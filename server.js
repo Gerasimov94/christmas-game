@@ -6,6 +6,7 @@ import { fileURLToPath } from 'node:url'
 import { WebSocketServer } from 'ws'
 import QRCode from 'qrcode'
 import { Room, images } from './lib/room.js'
+import { remember } from './lib/questions.js'
 import { pick, rnd, isObj, SPEED } from './lib/util.js'
 
 const PORT = Number(process.env.PORT) || 3000
@@ -188,6 +189,7 @@ function hello(c, m, ip) {
       const mine = recentRooms(ip)
       if (mine.length >= MAX_ROOMS_MIN || !(r = createRoom())) return err('toomany')
       made.set(ip, [...mine, Date.now()])
+      remember(r, m.seen)
     }
     c.room?.detach(c)
     c.role = 'tv'; c.player = null

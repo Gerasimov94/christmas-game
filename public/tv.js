@@ -500,11 +500,15 @@ function syncMedia(s) {
 }
 
 const mem = { get() { try { return JSON.parse(localStorage.getItem('mo-room') || 'null'); } catch { return null; } }, set(v) { try { v ? localStorage.setItem('mo-room', JSON.stringify(v)) : localStorage.removeItem('mo-room'); } catch {} } };
+// Что уже показывали на этом телевизоре: { колода: [ключи, от старых к новым] }
+const seen = { all: (() => { try { return JSON.parse(localStorage.getItem('mo-seen')) || {}; } catch { return {}; } })(),
+  add([deck, key]) { const l = this.all[deck] || []; if (l.at(-1) === key) return; this.all[deck] = [...l.filter((k) => k !== key), key].slice(-400); try { localStorage.setItem('mo-seen', JSON.stringify(this.all)); } catch {} } };
 let room = mem.get(); if (room && !(Date.now() - room.at < 12 * 3600e3)) room = null;
 
 function onState(s) {
   const old = S; S = s; setClock(s);
   if (s.code && s.key && (room?.code !== s.code || room?.key !== s.key || Date.now() - room.at > 60e3)) { room = { code: s.code, key: s.key, at: Date.now() }; mem.set(room); if (old && old.code !== s.code) key = ''; }
+  if (Array.isArray(s.q?.seen)) seen.add(s.q.seen);
   if (old && s.phase === 'lobby') s.players.forEach((p, i) => { if (!old.players.some((o) => o.id === p.id)) sfx.join(i); });
   if (menuId && (s.phase !== 'lobby' || !s.players.some((p) => p.id === menuId))) closeMenu();
   try { render(old); } catch (e) { console.error('render', e); }
@@ -652,7 +656,7 @@ function begin(keep) {
   app.innerHTML = '<section class="tune"><h1>Настраиваем антенну…</h1></section>'; document.body.dataset.screen = 'tune';
   snd.onMedia((t, qid) => net.send({ t, qid }));
   net = connect({
-    hello: () => ({ t: 'hello', role: 'tv', ...(room ? { code: room.code, key: room.key } : {}) }),
+    hello: () => ({ t: 'hello', role: 'tv', seen: seen.all, ...(room ? { code: room.code, key: room.key } : {}) }),
     onState,
     onTick: (m) => { if (S?.q?.kind === 'tug') V.tug.tick(m); },
     onErr: (e) => { console.warn('server err', e); if (e === 'noroom' || e === 'badpin') { room = null; mem.set(null); setTimeout(() => net.reconnect(), 500); } else if (e === 'toomany') { toast('Сервер занят. Попробую ещё раз через 20 секунд'); setTimeout(() => net.reconnect(), 20000); } },

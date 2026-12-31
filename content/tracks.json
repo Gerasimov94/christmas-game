@@ -36,14 +36,6 @@
  },
  {
   "g": "ny",
-  "artist": "Лариса Долина",
-  "title": "Три белых коня",
-  "yt": "eRB45a3gCb4",
-  "start": 28,
-  "cover": "https://i.ytimg.com/vi/eRB45a3gCb4/hqdefault.jpg"
- },
- {
-  "g": "ny",
   "artist": "Bobby Helms",
   "title": "Jingle Bell Rock",
   "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f3/41/6f/f3416f25-5135-184c-1568-33a60ce0150d/mzaf_7684123531345864826.plus.aac.p.m4a",
@@ -156,28 +148,6 @@
  },
  {
   "g": "ny",
-  "artist": "Майя Кристалинская",
-  "title": "А снег идёт",
-  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/97/ad/5d/97ad5dae-b95b-ee07-0c1d-0a28ec1f9fc5/mzaf_9029088120887304776.plus.aac.p.m4a",
-  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f4/ed/14/f4ed143d-842f-e07a-b265-ad42c7777bae/13_001_Mayya_Kristalinskaya-Dva_berega.jpg/600x600bb.jpg"
- },
- {
-  "g": "ny",
-  "artist": "Нина Бродская",
-  "title": "Звенит январская вьюга",
-  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/93/71/22/9371221a-c297-225c-6aa3-34d7dd9857d8/mzaf_18424369011882504175.plus.aac.p.m4a",
-  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/30/17/c2/3017c2d9-9c82-3a69-0193-c8bba10e3356/cover.jpg/600x600bb.jpg"
- },
- {
-  "g": "ny",
-  "artist": "Валентина Толкунова",
-  "title": "Кабы не было зимы",
-  "yt": "SSDbxTteIVw",
-  "start": 8,
-  "cover": "https://i.ytimg.com/vi/SSDbxTteIVw/hqdefault.jpg"
- },
- {
-  "g": "ny",
   "artist": "Иванушки International",
   "title": "Снегири",
   "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/97/64/60/976460fa-8147-866e-9544-11b0234b7dce/mzaf_17497496231659418969.plus.aac.p.m4a",
@@ -213,17 +183,444 @@
  },
  {
   "g": "ny",
-  "artist": "Сергей Никитин",
-  "title": "Никого не будет в доме",
-  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a2/54/fa/a254fa80-b363-f87a-945e-73b96b6804c0/mzaf_10275943826842367243.plus.aac.p.m4a",
-  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/eb/63/27/eb632728-ee9a-e532-4c39-fc46750eaeae/859710120146_cover.jpg/600x600bb.jpg"
- },
- {
-  "g": "ny",
   "artist": "Аида Ведищева",
   "title": "Песенка о медведях",
   "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/67/64/50/67645012-5d32-4650-b899-96947f3c917f/mzaf_11372438896754063989.plus.aac.p.m4a",
   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/03/dd/91/03dd912c-7997-8ce6-39b4-84925d6d832e/cover.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ny",
+  "artist": "Nat King Cole",
+  "title": "The Christmas Song",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/02/a8/0b/02a80bea-cc29-f823-fff8-760762015fae/mzaf_16926067373634387367.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/c3/ee/44/c3ee4489-ba34-b2a3-c78b-8aa148480abf/13ULAIM55378.rgb.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ny",
+  "artist": "Bing Crosby",
+  "title": "White Christmas",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cc/7e/fd/cc7efdf4-14ab-e1ec-1ad8-de59d71dc868/mzaf_6349972324223921938.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2c/22/42/2c224295-e7da-4b7b-82e2-841f659ba4a0/17UM1IM15005.rgb.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ny",
+  "artist": "Elvis Presley",
+  "title": "Blue Christmas",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/99/e6/53/99e653f9-c4cb-0c77-9397-9159b8e4c153/mzaf_16053016323343710080.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/2b/42/11/2b421108-4fa4-9f48-cfbf-c23bdd2367e4/dj.msshgqbq.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ny",
+  "artist": "Gene Autry",
+  "title": "Rudolph the Red-Nosed Reindeer",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ba/d3/3f/bad33fa8-b1f7-38b0-f5ec-54d1a11c2009/mzaf_17288501670485038322.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9a/20/2a/9a202ab8-bbdd-7df5-dfd7-7157c489bfb7/mzi.jjfufjvk.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ny",
+  "artist": "Burl Ives",
+  "title": "A Holly Jolly Christmas",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b5/ba/57/b5ba5744-8381-7b0f-5c5d-117564bb9bbc/mzaf_13046714248676742941.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/8f/83/4c/8f834c3f-6931-d183-85af-69b269618fd6/14UMGIM50722.rgb.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ny",
+  "artist": "Slade",
+  "title": "Merry Xmas Everybody",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/33/4a/5d/334a5d3b-76f5-c464-34d6-d8ba02b4774f/mzaf_16045216256200271084.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bc/14/3a/bc143ad5-9d57-bfaa-ec92-961bdb757984/4050538465952_Cover.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ny",
+  "artist": "Shakin' Stevens",
+  "title": "Merry Christmas Everyone",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fa/1c/f7/fa1cf775-7966-007e-1b5a-aba325da78f9/mzaf_6530323798403930053.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/fc/91/b9/mzi.ntawvhlc.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ny",
+  "artist": "Wizzard",
+  "title": "I Wish It Could Be Christmas Everyday",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/0e/63/7d/0e637d8f-0298-9044-d46d-97a6463db209/mzaf_13007132719045361143.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/56/b3/ae/56b3aeec-9811-9b8c-0ac2-463eac3e1549/5099951535254_1400x1400_300dpi.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ny",
+  "artist": "The Pogues",
+  "title": "Fairytale of New York",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/d6/a6/dfd6a6e3-8d00-6777-630a-69b0218c640f/mzaf_5765105643178645428.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c8/a7/96/c8a7961f-de9e-2d11-6c3c-6fd82726cf11/mzi.byfhqqvy.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ny",
+  "artist": "Justin Bieber",
+  "title": "Mistletoe",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/80/38/8f/80388fe0-4216-8c97-7418-6f7bc3f99dff/mzaf_169641992222543390.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/71/b9/49/71b9493c-57d3-c2dc-0ef0-d38417d7e937/11UMGIM34123.rgb.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ny",
+  "artist": "Darlene Love",
+  "title": "Christmas (Baby Please Come Home)",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7c/e3/de/7ce3deef-72e9-1e44-dfed-94d0de893fbb/mzaf_14262259783583334773.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/92/5f/2e925fa4-6a4e-a15e-7cfc-bb3f13f053e1/mzi.ermvbetx.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ny",
+  "artist": "The Ronettes",
+  "title": "Sleigh Ride",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3d/4f/63/3d4f631b-6e1e-8247-cf5d-d972388f828f/mzaf_864827785457744084.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/92/5f/2e925fa4-6a4e-a15e-7cfc-bb3f13f053e1/mzi.ermvbetx.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ny",
+  "artist": "Elton John",
+  "title": "Step Into Christmas",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/0e/eb/980eeb9a-8497-0898-36d6-d59d03d7d464/mzaf_15178655706274676952.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/dc/02/ee/dc02ee4a-ff56-75df-64d4-9afcf8c0885d/18UMGIM35649.rgb.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ny",
+  "artist": "East 17",
+  "title": "Stay Another Day",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/eb/93/47/eb9347d9-cef9-d44e-be99-9c9d0f3595bb/mzaf_4427932652544332916.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/1b/ce/e3/1bcee3fd-2ff6-e727-421c-368881941dd5/639842819725.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ny",
+  "artist": "Coldplay",
+  "title": "Christmas Lights",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f9/b0/e0/f9b0e068-29c8-ef10-7e57-6c2a9656f33d/mzaf_11668376369653060732.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/51/a3/c6/51a3c6b0-e243-7330-b27b-67bd625ff4ec/5099907194658.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ny",
+  "artist": "Ed Sheeran",
+  "title": "Merry Christmas",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b4/6a/a3/b46aa311-549e-2a44-775f-a28690525a69/mzaf_12409963967713336352.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f4/22/23/f42223bc-9636-239d-83ba-95313f0c3f8a/190296347870.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ny",
+  "artist": "Katy Perry",
+  "title": "Cozy Little Christmas",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c7/79/ce/c779cef3-d430-ec7f-7501-1ea7824b21a7/mzaf_15806185904826986350.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/7e/bb/cc/7ebbcc2c-0f40-aad8-b598-8d4c5d8b38c9/18UMGIM75340.rgb.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ny",
+  "artist": "Trans-Siberian Orchestra",
+  "title": "Christmas Eve / Sarajevo 12/24",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b0/38/91/b03891ea-6391-a733-49d5-9018e368abb2/mzaf_9964688680833563114.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/a8/36/d2/a836d21e-4cea-21ec-9bf5-826d98929693/603497827572.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ny",
+  "artist": "Boney M.",
+  "title": "Feliz Navidad",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/6f/26/30/6f2630fd-8f64-3ee5-da84-91c4c2c39cb2/mzaf_15851873055548674267.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/97/9b/03/979b03f4-32e0-150c-c0ce-99ec5ae2e4d8/886444164719.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ny",
+  "artist": "Boney M.",
+  "title": "Little Drummer Boy",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/28/ec/d8/28ecd852-a075-0668-2d42-4f0a557055c2/mzaf_5587149653352570677.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/13/7d/c2/137dc2b7-61db-4976-0d57-f5acd515796f/743217679125.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ny",
+  "artist": "Chuck Berry",
+  "title": "Run Rudolph Run",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/58/6f/3a/586f3a1f-4ecf-f7b0-4054-d248cad10a64/mzaf_17152062686162825334.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3a/7a/1b/3a7a1ba9-cbbb-8c92-11c9-a29934045529/06UMGIM18712.rgb.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ny",
+  "artist": "Britney Spears",
+  "title": "My Only Wish (This Year)",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/04/fb/14/04fb1413-747e-0940-dfe8-06dad1275fcd/mzaf_12502426592996065001.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c4/25/d8/c425d8ea-a2aa-6f19-f9d4-e19057957818/886448715719.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ny",
+  "artist": "*NSYNC",
+  "title": "Merry Christmas, Happy Holidays",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a4/17/53/a41753fe-1350-36cd-0640-93702c6cd0cb/mzaf_830242677432634890.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e5/1a/8f/e51a8f6f-a18c-596f-2011-bb1dad5f5958/886449471355.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ny",
+  "artist": "Destiny's Child",
+  "title": "8 Days of Christmas",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3f/82/78/3f8278f5-d2a0-4c0a-999a-8898e7e4794f/mzaf_3047734826171798152.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/82/c7/c2/82c7c28b-2755-1ec7-ffe6-a878b331dd8c/mzi.pxpsgflw.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ny",
+  "artist": "Mariah Carey",
+  "title": "Oh Santa!",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0f/d2/e7/0fd2e798-c151-3e43-cfcc-1072b2dda30a/mzaf_18294270117429840076.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ff/43/a7/ff43a705-1235-1598-3bc5-35e784ba2dd6/10UMGIM27509.rgb.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ny",
+  "artist": "Mariah Carey",
+  "title": "Christmas (Baby Please Come Home)",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bd/2f/e8/bd2fe860-7e43-7040-5ad7-5444144716db/mzaf_7778351664210431680.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ny",
+  "artist": "Ariana Grande",
+  "title": "December",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f3/97/08/f3970872-cf42-938b-2aa8-948cd4c85d03/mzaf_11816072747581611325.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/f7/83/97/f7839789-11a0-a4dd-3c13-49f743c4111b/15UMGIM78630.rgb.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ny",
+  "artist": "Ariana Grande",
+  "title": "Last Christmas",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/49/f5/e6/49f5e66d-bfc8-bb1c-f777-a86661fefedf/mzaf_2388101694582525243.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/8d/a9/f4/8da9f441-0ed7-feb8-248a-60305bae6ee9/13UAEIM36173.rgb.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ny",
+  "artist": "Sia",
+  "title": "Candy Cane Lane",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8c/58/71/8c587186-9ca1-9049-90f0-32833c80162c/mzaf_4893583204600383934.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/85/c3/21/85c32113-1c4c-571c-7602-88f568d8081c/075679861016.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ny",
+  "artist": "Sia",
+  "title": "Santa's Coming for Us",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2c/2e/7d/2c2e7d40-f454-818d-0566-fd2ae73d0809/mzaf_9534195289065737816.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/85/c3/21/85c32113-1c4c-571c-7602-88f568d8081c/075679861016.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ny",
+  "artist": "Taylor Swift",
+  "title": "Christmas Tree Farm",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b8/8e/9a/b88e9a9f-f155-cfc7-619a-fc76d13bbb9d/mzaf_3447832727128002030.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ca/55/5a/ca555a0e-c360-26e6-437d-098b0089482a/19UM1IM09492.rgb.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ny",
+  "artist": "Jonas Brothers",
+  "title": "Like It's Christmas",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/88/46/96/88469686-df97-ed5f-f77d-e0b9d145b4a5/mzaf_13808921652563433889.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/27/9d/df/279ddfe1-74db-1929-b48e-8faade18e3a1/19UMGIM98457.rgb.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ny",
+  "artist": "Gwen Stefani",
+  "title": "You Make It Feel Like Christmas",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/25/7f/02/257f02fe-4d99-d2cc-71d9-7f245e6aa495/mzaf_14299181664889803755.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/63/06/a0/6306a053-da26-9695-4922-10b2bddca8f7/25UM1IM70951.rgb.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ny",
+  "artist": "Lady Gaga",
+  "title": "Christmas Tree",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/27/cc/b5/27ccb5b6-2764-1948-9b78-d252fb198521/mzaf_1833981219987045253.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/92/97/b3/9297b3c3-589e-e297-0a44-e8eee0e39d82/08UMGIM27975.rgb.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ny",
+  "artist": "Leona Lewis",
+  "title": "One More Sleep",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9a/7d/4d/9a7d4d68-0587-ca9f-5a57-037c6847bf1f/mzaf_12010282828486430800.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Features114/v4/1a/f6/f1/1af6f136-ee52-aea9-609c-b43773767848/dj.rtymjggo.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ny",
+  "artist": "Michael Bublé",
+  "title": "Holly Jolly Christmas",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/36/a8/39/36a839cb-a9b8-259c-a1af-5a8220695019/mzaf_12769162029779186972.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/37/2d/6e/372d6e16-7a32-91f0-1a03-0f2d9dbe389e/093624942788.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ny",
+  "artist": "Michael Bublé",
+  "title": "Santa Claus Is Coming to Town",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8d/44/88/8d44889e-c85e-76e6-31b0-b9468753db4c/mzaf_11721961430607741331.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/64/30/b56430c1-aafb-4af5-0f29-f278c02d2093/093624826903.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ny",
+  "artist": "Michael Bublé",
+  "title": "Have Yourself a Merry Little Christmas",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7d/94/af/7d94afbf-882d-ab59-cd0f-f63575c82c60/mzaf_3071607417886880075.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/37/2d/6e/372d6e16-7a32-91f0-1a03-0f2d9dbe389e/093624942788.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ny",
+  "artist": "Donny Hathaway",
+  "title": "This Christmas",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f5/5e/0b/f55e0bf0-2b0e-0374-7547-3d425ead052d/mzaf_15882219478616395243.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/50/f8/64/50f86432-2051-dcb6-c80c-26751db6c88a/mzi.nsvpouqk.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ny",
+  "artist": "Chris Brown",
+  "title": "This Christmas",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/18/fd/df/18fddf9a-9bef-5987-406b-5f6fc631f2b2/mzaf_14025794984342089355.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/2c/46/02/2c4602a1-7c0f-198b-fc20-4dd73a71124f/mzi.omijuwxs.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ny",
+  "artist": "Stevie Wonder",
+  "title": "What Christmas Means to Me",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/46/27/8f/46278f52-75d6-22d0-d54d-bca699969660/mzaf_13857087916508257919.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/48/38/75/4838752f-752a-524a-7621-5011c99c202d/24UMGIM56142.rgb.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ny",
+  "artist": "Boyz II Men",
+  "title": "Let It Snow",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/19/6a/63/196a63fc-7ae5-7feb-b4dc-9fd889b9c27e/mzaf_14440404118779666913.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fe/86/29/fe8629ff-c42a-f3cc-a482-aae1518d88c4/24UM1IM08706.rgb.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ny",
+  "artist": "TLC",
+  "title": "Sleigh Ride",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/af/4d/de/af4dde3f-f5e2-2163-86ae-e7808082f053/mzaf_878709816454535890.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/2c/46/02/2c4602a1-7c0f-198b-fc20-4dd73a71124f/mzi.omijuwxs.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ny",
+  "artist": "Run-D.M.C.",
+  "title": "Christmas in Hollis",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f3/d2/99/f3d29963-6e49-4284-8dce-c1ca7423c861/mzaf_4452221627966559044.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/69/c2/5f/69c25f60-b3ea-e75a-7e37-04a7a34772ed/06UMGIM58619.rgb.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ny",
+  "artist": "Whitney Houston",
+  "title": "Do You Hear What I Hear?",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1f/9f/48/1f9f4876-7d81-659b-1690-96bbbfad68d5/mzaf_1043182280783034260.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/03/50/76/035076da-d210-c4e4-9385-d10ab37c7bc1/dj.frcjtlhl.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ny",
+  "artist": "Backstreet Boys",
+  "title": "Christmas Time",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c9/6b/f1/c96bf176-1a21-dd57-8c49-c47a14caa569/mzaf_2070774477362700513.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/dc/c7/42/mzi.tvdsthxh.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ny",
+  "artist": "Christina Aguilera",
+  "title": "The Christmas Song",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/54/dd/c8/54ddc81c-1d99-6fe9-61ce-404fdded340c/mzaf_18241017906341300955.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/e7/c4/31/mzi.cmrkadag.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ny",
+  "artist": "Céline Dion",
+  "title": "O Holy Night",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ba/8b/cd/ba8bcd52-cb6f-e55d-974f-db652768b4a1/mzaf_3405981636975920822.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/a1/19/40/a11940e9-2bf4-7d56-df1d-47fe7c736d7e/886448694656.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ny",
+  "artist": "The Darkness",
+  "title": "Christmas Time (Don't Let the Bells End)",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9a/65/e5/9a65e552-a612-f7f2-7d4c-d6ed7be5c667/mzaf_15381169295286627294.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/39/7d/f6/397df6d0-d0aa-34c4-a148-136983fa7423/190295345532.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ny",
+  "artist": "Pentatonix",
+  "title": "Carol of the Bells",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2d/b5/fc/2db5fc6f-285f-6b0c-e7e5-3e62585aa492/mzaf_12681401562921973088.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b8/46/7d/b8467deb-c828-1ce9-6573-2e1303608a26/886447949801.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ny",
+  "artist": "Kylie Minogue",
+  "title": "Santa Baby",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/65/41/c9/6541c9fd-09a4-e74c-f12d-ed3ebd2f16d7/mzaf_11595507214524497862.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/95/15/35/95153543-6066-f2e8-a1db-1b081188bdbd/5099907067853.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ny",
+  "artist": "Madonna",
+  "title": "Santa Baby",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/af/34/1e/af341e57-5e72-d459-54ad-5cfdb2dfd67b/mzaf_5084342900049977215.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/69/c2/5f/69c25f60-b3ea-e75a-7e37-04a7a34772ed/06UMGIM58619.rgb.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ny",
+  "artist": "John Legend",
+  "title": "Bring Me Love",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/27/27/55/27275524-beb6-ec48-52dc-7577998d8976/mzaf_15476759146633474361.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/72/c9/f7/72c9f778-6936-43a9-9cc0-f2e38b34ff40/886447898284.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ny",
+  "artist": "Dan + Shay",
+  "title": "Officially Christmas",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4a/53/0e/4a530ecb-b949-8c08-90ce-48b65d0556b3/mzaf_423214206524565028.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/3a/bd/73/3abd7307-f07d-4ac9-0100-d35bf05f061c/054391911902.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ny",
+  "artist": "Meghan Trainor",
+  "title": "My Kind of Present",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/63/52/12/635212bb-c72b-186c-f0e7-caf07aa9c42a/mzaf_18133750032501462932.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/25/a4/3c/25a43cdf-2b07-b256-a77c-6fe2e73a9dc7/886449648795.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ny",
+  "artist": "Cher",
+  "title": "DJ Play a Christmas Song",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e1/43/a7/e143a707-74c9-ddea-68d5-5ee10a428d03/mzaf_7389680981071827704.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ac/d5/7f/acd57f02-85dc-6110-e352-efcab992b595/093624851219.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ny",
+  "artist": "The Waitresses",
+  "title": "Christmas Wrapping",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/7f/e5/29/7fe529dc-d204-058f-5c48-982144201916/mzaf_3940405499940677259.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/4c/02/9f/4c029f67-0584-2da5-bf48-07fdc1d34a4c/22UMGIM75402.rgb.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ny",
+  "artist": "Queen",
+  "title": "Thank God It's Christmas",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c9/f5/ab/c9f5abb9-1699-4bd6-e4b6-aeeecdff91c1/mzaf_2346532812641543048.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/34/38/5c/34385cb8-81bf-5c7f-993d-103bcf4a7cfa/602527717661.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ny",
+  "artist": "Bryan Adams",
+  "title": "Christmas Time",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7b/6a/29/7b6a29d3-53dd-24c6-f84e-7e2e94bf39cc/mzaf_7512421440171375078.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f5/2b/09/f52b0930-e537-aecb-3b68-7bee65120f36/09UMGIM41736.rgb.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ny",
+  "artist": "Dean Martin",
+  "title": "Baby, It's Cold Outside",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/aa/b8/37/aab837cd-db4c-4a97-a3a7-4629087d31a7/mzaf_8819150528523938489.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a5/6f/84/a56f8452-ab01-07c7-b395-29af364caa06/13UACIM76530.rgb.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ny",
+  "artist": "Frank Sinatra",
+  "title": "Santa Claus Is Comin' to Town",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fe/f3/2a/fef32a04-84b9-dc4e-ddf2-706e3ffb179e/mzaf_2367205782230127135.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/bf/94/ee/bf94ee66-ddcd-5c07-79cf-d138136e9381/886448049852.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ny",
+  "artist": "U2",
+  "title": "New Year's Day",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/13/35/67/133567de-b835-6ec1-86f4-66aa83c4e45b/mzaf_4547231142406960005.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6b/0a/0d/6b0a0d5b-2831-06e9-3471-3befad197c1d/17UMGIM87714.rgb.jpg/600x600bb.jpg"
  },
  {
   "g": "ru",
@@ -241,6 +638,13 @@
  },
  {
   "g": "ru",
+  "artist": "Руки Вверх",
+  "title": "Он тебя целует",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/55/cd/b0/55cdb02e-77da-2742-3848-0dd904d5040b/mzaf_9379201950764110207.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/02/5f/6c/025f6c50-31ff-e110-fa8e-f164c85095f1/cover.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ru",
   "artist": "t.A.T.u.",
   "title": "Нас не догонят",
   "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/91/7c/be/917cbe79-9f2c-eec6-295f-a59303d88b14/mzaf_9070324831687616166.plus.aac.p.m4a",
@@ -248,38 +652,10 @@
  },
  {
   "g": "ru",
-  "artist": "Звери",
-  "title": "Районы-кварталы",
-  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c5/16/24/c516246f-6d52-397b-231f-cd1856544154/mzaf_7511165917986930630.plus.aac.p.m4a",
-  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/73/8c/3e/738c3e6f-7d01-2b70-e7de-05f77b5ae314/0.jpg/600x600bb.jpg"
- },
- {
-  "g": "ru",
-  "artist": "Сплин",
-  "title": "Выхода нет",
-  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4c/55/ff/4c55ff85-7312-52a9-b0d6-e5d281ed8244/mzaf_8619854647132315838.plus.aac.p.m4a",
-  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/29/8e/d5/298ed5aa-1cc7-1303-8157-50adb3e77643/cover.jpg/600x600bb.jpg"
- },
- {
-  "g": "ru",
-  "artist": "Земфира",
-  "title": "Искала",
-  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/77/cd/be/77cdbedf-a17f-a60a-7f90-3b00a2f60f63/mzaf_14188940599415065380.plus.aac.p.m4a",
-  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/bb/ca/d0/bbcad0b1-109b-f19b-e4f4-18a35e526ab4/3610154399133.jpg/600x600bb.jpg"
- },
- {
-  "g": "ru",
-  "artist": "Мумий Тролль",
-  "title": "Владивосток 2000",
-  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/60/7c/b3/607cb3c9-84d9-eb77-39da-8edae2e51069/mzaf_2326934792345199355.plus.aac.p.m4a",
-  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ad/3c/71/ad3c7138-f58b-a08b-02cd-670db7b77594/Mumiy_Troll_The_Best_Cover_2000x2000.png/600x600bb.jpg"
- },
- {
-  "g": "ru",
-  "artist": "Кино",
-  "title": "Группа крови",
-  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b8/93/9e/b8939e79-2152-223e-7983-64059ac86998/mzaf_17538330426059398011.plus.aac.p.m4a",
-  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a2/f7/13/a2f713de-4af3-9e21-da3f-c73d747cd847/cover.jpg/600x600bb.jpg"
+  "artist": "t.A.T.u.",
+  "title": "Я сошла с ума",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e9/55/18/e9551893-08f6-facc-5742-d386d53c35ef/mzaf_18109261311873769135.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bf/e6/84/bfe6840a-edd8-be60-8ac3-6ce1f4180e0a/cover.jpg/600x600bb.jpg"
  },
  {
   "g": "ru",
@@ -304,6 +680,13 @@
  },
  {
   "g": "ru",
+  "artist": "Иванушки International",
+  "title": "Тополиный пух",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a8/9b/7b/a89b7b6d-38cd-1dc2-1fe1-eef41d9cdde7/mzaf_13703680820254011863.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ed/92/53/ed9253dd-1b9c-930a-b599-907fa352abd9/cover.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ru",
   "artist": "Hi-Fi",
   "title": "Не дано",
   "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/29/3e/b5/293eb5bf-bd10-a5fc-0001-a2386e6c8a4b/mzaf_14395098532097780956.plus.aac.p.m4a",
@@ -315,27 +698,6 @@
   "title": "Мало тебя",
   "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8d/dc/0e/8ddc0e2c-6a3f-b183-d42b-508461ed1665/mzaf_14086455613080871721.plus.aac.p.m4a",
   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/d3/d0/eb/d3d0eb94-1ea7-c552-853b-aaf745363f95/168496.jpg/600x600bb.jpg"
- },
- {
-  "g": "ru",
-  "artist": "Макс Корж",
-  "title": "Малиновый закат",
-  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/52/e3/af/52e3aff8-6d34-2a50-2ff0-b1a5019cb481/mzaf_1960971000188459194.plus.aac.p.m4a",
-  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/87/28/20/872820bb-3eb6-e8a3-1703-12a7874126cf/cover.jpg/600x600bb.jpg"
- },
- {
-  "g": "ru",
-  "artist": "Би-2",
-  "title": "Полковнику никто не пишет",
-  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/29/cb/ac/29cbac01-a994-aba9-3c70-14f984aa5d48/mzaf_3401294637160034307.plus.aac.p.m4a",
-  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/09/9f/bb/099fbb12-3a95-fc08-ea6d-5f73641b32e8/193483690865.jpg/600x600bb.jpg"
- },
- {
-  "g": "ru",
-  "artist": "Король и Шут",
-  "title": "Кукла колдуна",
-  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2d/54/f1/2d54f1b2-b8f0-5125-0eda-e584335b834d/mzaf_11197470712907748008.plus.aac.p.m4a",
-  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/23/ad/1f/23ad1fa6-b7e1-f60f-3afc-3f45ec24205f/cover.jpg/600x600bb.jpg"
  },
  {
   "g": "ru",
@@ -353,17 +715,17 @@
  },
  {
   "g": "ru",
-  "artist": "Little Big",
-  "title": "Skibidi",
-  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/41/e7/41/41e7412e-6859-475f-e4bd-c37c52a5c4fe/mzaf_5706429488870521084.plus.aac.p.m4a",
-  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/c4/39/2ec439de-9ac6-3c11-6d01-7313a562199a/190295595159.jpg/600x600bb.jpg"
- },
- {
-  "g": "ru",
   "artist": "Zivert",
   "title": "Life",
   "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/49/db/4b/49db4b9a-0586-01b4-9503-35c3c07b45fe/mzaf_16348026034856673183.plus.aac.p.m4a",
   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/50/46/ac/5046ac40-d83b-7682-d85e-01fa40a7bc69/cover.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ru",
+  "artist": "Zivert",
+  "title": "Beverly Hills",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/db/63/54/db63542e-f18a-f184-a5e4-3a7ab9649e63/mzaf_11421753398712295633.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ad/21/ea/ad21ea60-ed1f-5c71-fa1a-2fb5b3916c06/cover.jpg/600x600bb.jpg"
  },
  {
   "g": "ru",
@@ -374,24 +736,10 @@
  },
  {
   "g": "ru",
-  "artist": "Монеточка",
-  "title": "Каждый раз",
-  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f6/e6/b8/f6e6b8b2-66d0-c4ce-0fb3-8e4b9283ba8b/mzaf_3129263212239954854.plus.aac.p.m4a",
-  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a1/21/c6/a121c6f8-4614-bd1b-0c9e-5ddaaebd40e9/192562536353.jpg/600x600bb.jpg"
- },
- {
-  "g": "ru",
   "artist": "Артур Пирожков",
   "title": "Зацепила",
   "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7f/ef/71/7fef7128-9f1c-fc3d-097d-86350f3f78e1/mzaf_7571169454860243692.plus.aac.p.m4a",
   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/cc/d7/3d/ccd73d85-770c-114d-7a29-ae3870002aa5/contsched.wfoxcjsh.jpg/600x600bb.jpg"
- },
- {
-  "g": "ru",
-  "artist": "Технология",
-  "title": "Нажми на кнопку",
-  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/4d/bc/10/4dbc1062-c928-c0c3-7f72-62af48c27ce1/mzaf_9689498976149105262.plus.aac.p.m4a",
-  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ad/73/6e/ad736e68-14c4-8931-3a3f-ea189dcf9433/7422527634675.jpg/600x600bb.jpg"
  },
  {
   "g": "ru",
@@ -401,11 +749,179 @@
   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/63/61/f8/6361f8bb-0ac4-f571-be6a-6d79cbc191ad/cover.jpg/600x600bb.jpg"
  },
  {
-  "g": "world",
-  "artist": "Queen",
-  "title": "Don't Stop Me Now",
-  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/09/8a/5a/098a5a86-64e8-c5dc-1361-69bb8bfae005/mzaf_16847470439783324197.plus.aac.p.m4a",
-  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9e/ae/4a/9eae4a23-130a-4ed7-d590-bfa701f9acaf/602527717685.jpg/600x600bb.jpg"
+  "g": "ru",
+  "artist": "Cream Soda",
+  "title": "Плачу на техно",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ba/61/0d/ba610dda-f394-d973-c972-60447d150107/mzaf_15018128991356231685.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/03/d1/da/03d1da48-c609-db5a-38e7-060758b1457b/190295290191.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ru",
+  "artist": "Ёлка",
+  "title": "Прованс",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6c/fc/fb/6cfcfbe2-51b1-a10a-abae-75e156d051ab/mzaf_5129328777483797620.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/18/c9/14/18c914df-1caa-9b60-f23e-1cc3ac8637c2/cover.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ru",
+  "artist": "МакSим",
+  "title": "Знаешь ли ты",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cd/e1/cc/cde1cc7d-2f29-09a6-339d-195bb557dbb0/mzaf_4225576299175216220.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/9a/af/da/9aafda94-1675-ca5b-48a3-b93b8e99362e/825646512461.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ru",
+  "artist": "Глюк'oZa",
+  "title": "Невеста",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/77/fe/1e/77fe1e3a-92ba-e576-6cbb-1b7e786ed680/mzaf_13838025479079805012.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/88/7e/b1/887eb1f4-03f3-b413-2556-639bd49a21d9/0.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ru",
+  "artist": "Блестящие",
+  "title": "Чао, бамбина",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ef/3d/ae/ef3dae04-3365-0d7f-5d05-cb513c1d8b96/mzaf_17687377264710378527.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/28/a0/f9/28a0f914-03e1-209b-7e1a-b6ee8c12ddfd/cover.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ru",
+  "artist": "Демо",
+  "title": "Солнышко",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6f/db/e9/6fdbe9be-60dc-3279-bd04-1de732bb0dc7/mzaf_14651879588263526684.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d2/fb/76/d2fb7688-d96d-1997-d607-6706abc506fe/0.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ru",
+  "artist": "Наташа Королёва",
+  "title": "Маленькая страна",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/8f/a5/73/8fa57318-a998-bf3b-67cf-ced651481a16/mzaf_10359523449394016402.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/26/a3/10/26a3106e-6ece-2961-17e2-8da905fbbc9a/cover.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ru",
+  "artist": "Дима Билан",
+  "title": "Молния",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ed/b6/13/edb6139a-d2c8-f81d-edcf-b38f59f582bf/mzaf_17254563761114678955.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/78/fc/ee/78fcee4b-d204-a085-d382-8e8244c0854e/0.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ru",
+  "artist": "Дима Билан",
+  "title": "Believe",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/21/76/1d/21761df7-0731-72e9-36d3-e3ef20b725e9/mzaf_8076123633101804970.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9a/5b/33/9a5b3387-f574-19b2-f67d-b4a2691e97c8/0.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ru",
+  "artist": "Алла Пугачёва",
+  "title": "Позови меня с собой",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a7/83/96/a78396f3-9430-13fb-dfee-8d1d80b8e9ce/mzaf_18113912141270992590.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/99/d2/1d/99d21d7d-bb55-0975-1c4a-db6d7a9ebdf1/cover.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ru",
+  "artist": "Алла Пугачёва",
+  "title": "Айсберг",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/d0/27/6a/d0276a38-0666-713f-f77b-13c1dc570579/mzaf_2164891960253243205.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/43/9e/ba/439eba9e-b2af-cc1d-bf79-355a1c5f3fac/cover.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ru",
+  "artist": "Кристина Орбакайте",
+  "title": "Перелётная птица",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8c/58/79/8c587941-1eb0-2a8f-779b-507d04a881a4/mzaf_10059523166098169769.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/9a/23/93/9a239376-2e8b-592f-e68f-94dc8f56c7bc/cover.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ru",
+  "artist": "Валерий Меладзе",
+  "title": "Салют, Вера",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/43/f0/ef/43f0ef1f-d1c9-d7a5-32f9-1657d2f6cea1/mzaf_8932792620513795174.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/2c/7e/cd/2c7ecde5-2d30-4e07-3656-3a751c30764e/cover.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ru",
+  "artist": "Валерий Меладзе",
+  "title": "Сэра",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4a/08/26/4a0826bb-6f07-ceeb-9144-84388f04e80d/mzaf_4441467713836152350.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/2c/7e/cd/2c7ecde5-2d30-4e07-3656-3a751c30764e/cover.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ru",
+  "artist": "Глюк'oZa",
+  "title": "Танцуй, Россия",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/52/47/f1/5247f1ed-a955-7b15-6f12-9fb022f33f61/mzaf_8352402921755435001.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/57/4a/ea/574aeac4-7a69-7528-6419-727b8b6f55e5/2395207.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ru",
+  "artist": "ВИА Гра",
+  "title": "Попытка №5",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/7d/af/6e7dafd9-2435-e88f-1aa4-f03b13a5560c/mzaf_14336490638378751529.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/51/bf/3d/51bf3d3f-d13f-7f02-ba22-3ad4a25ab557/cover.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ru",
+  "artist": "Градусы",
+  "title": "Режиссёр",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/03/ed/db/03eddb5a-3a07-a424-ed11-afb09ff6ce2a/mzaf_13066539162390427487.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/3b/c6/f9/3bc6f93d-e41c-8977-7d36-e5ed74c0871e/album_id_3764799.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ru",
+  "artist": "Нюша",
+  "title": "Выбирать чудо",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ba/10/1a/ba101a3f-84bf-7322-1224-f2c3a4f57116/mzaf_5457490560389144457.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/be/d0/fc/bed0fc8e-6e82-7e8a-c5b6-57afef078af3/cover.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ru",
+  "artist": "МакSим",
+  "title": "Трудный возраст",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a1/3f/65/a13f65ed-0c41-56d7-5f4c-709b1452cf0b/mzaf_3131818092033700009.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/9a/af/da/9aafda94-1675-ca5b-48a3-b93b8e99362e/825646512461.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ru",
+  "artist": "Дискотека Авария",
+  "title": "Небо",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/25/87/eb/2587eba5-00ee-f53d-ef7c-955e3de7ab6a/mzaf_12993021022109836016.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/5d/7e/18/5d7e1810-5d86-819e-f211-1f896d66bdf6/cover.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ru",
+  "artist": "Loboda",
+  "title": "Твои глаза",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/68/01/e4/6801e4f3-7a87-f734-e6ca-92ec993f205e/mzaf_6472983673520972541.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/81/eb/6b/81eb6b82-572d-8694-8313-67f623094824/cover.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ru",
+  "artist": "Quest Pistols",
+  "title": "Белая стрекоза любви",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/88/90/04/889004e9-f36e-08b0-db02-5d4b86b8e0ca/mzaf_4782181586687839600.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/03/9b/4f/039b4f6c-8fca-6fa6-7efe-7599e1b333f8/cover.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ru",
+  "artist": "Фабрика",
+  "title": "Про любовь",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f6/b3/74/f6b37465-e65c-b313-3b2c-8199838dd767/mzaf_16499848089943723103.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/fd/f4/51/fdf45171-a8c8-c950-1688-4f8e1db651d8/cover.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ru",
+  "artist": "Отпетые мошенники",
+  "title": "Люби меня, люби",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d6/82/a6/d682a648-c53e-c0fe-ea3d-7c3351bee3a4/mzaf_9718671987097667079.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c1/4e/22/c14e222c-4b7b-194f-1ac0-0b6ca3951797/cover.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ru",
+  "artist": "Little Big",
+  "title": "Uno",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9e/1a/8c/9e1a8c1c-9277-67fe-bb4b-c0ad2d41e839/mzaf_17198178998263081418.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/3a/ee/70/3aee7006-f556-11f5-b3fd-b78835090045/190295289966.jpg/600x600bb.jpg"
  },
  {
   "g": "world",
@@ -455,13 +971,6 @@
   "title": "Despacito",
   "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0d/cb/ec/0dcbec41-5e9e-bd09-7cdd-fdff44acdf78/mzaf_17345185466754008149.plus.aac.p.m4a",
   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e2/ef/f0/e2eff0bc-c51d-7de5-9280-6891ddcee71b/18UMGIM85289.rgb.jpg/600x600bb.jpg"
- },
- {
-  "g": "world",
-  "artist": "Nirvana",
-  "title": "Smells Like Teen Spirit",
-  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/65/49/4e/65494e02-b6d3-26d8-6b0c-9bd98dcf4d5d/mzaf_7665413316386155700.plus.aac.p.m4a",
-  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/95/fd/b9/95fdb9b2-6d2b-92a6-97f2-51c1a6d77f1a/00602527874609.rgb.jpg/600x600bb.jpg"
  },
  {
   "g": "world",
@@ -528,13 +1037,6 @@
  },
  {
   "g": "world",
-  "artist": "Boney M.",
-  "title": "Rasputin",
-  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3e/e6/5d/3ee65dc9-5aea-8ecc-556b-1015749f8ecb/mzaf_6928009551814511431.plus.aac.p.m4a",
-  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b7/86/45/b786452a-a723-eaed-8170-cdc261367eb7/886443575578.jpg/600x600bb.jpg"
- },
- {
-  "g": "world",
   "artist": "Lady Gaga",
   "title": "Bad Romance",
   "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8b/61/91/8b619112-037f-cf92-6ea2-49b2c2e6da93/mzaf_15075202270114110481.plus.aac.p.m4a",
@@ -569,11 +1071,727 @@
   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/65/29/ca/6529cad4-827a-8aa5-ebbc-f9de2ea33af2/00602567825265.rgb.jpg/600x600bb.jpg"
  },
  {
+  "g": "world",
+  "artist": "Queen",
+  "title": "I Want to Break Free",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/83/7b/34/837b3417-e98c-cb99-789b-6e02591ac7d3/mzaf_2580454238131929737.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/34/38/5c/34385cb8-81bf-5c7f-993d-103bcf4a7cfa/602527717661.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Michael Jackson",
+  "title": "Billie Jean",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dc/bc/8a/dcbc8a3e-4ce1-c00d-cc02-eda2212053c7/mzaf_8347559338388601510.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/32/4f/fd/324ffda2-9e51-8f6a-0c2d-c6fd2b41ac55/074643811224.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Michael Jackson",
+  "title": "Beat It",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/88/cd/46/88cd46bd-dba7-1dc2-a63b-e8c111ac4fc3/mzaf_4042555053237612653.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/32/4f/fd/324ffda2-9e51-8f6a-0c2d-c6fd2b41ac55/074643811224.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Madonna",
+  "title": "Hung Up",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/65/45/c3/6545c319-f578-6e0a-ab1d-f7ea3089f297/mzaf_15842461037347473100.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/24/5a/e8/245ae865-c767-310b-c8ee-6b3a05e43fd4/dj.hgvybcjz.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Madonna",
+  "title": "La Isla Bonita",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bd/37/4b/bd374b96-5389-d3c6-078d-224a1626dafc/mzaf_18323262469914382393.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ab/f6/3d/abf63d25-a582-a1ef-dcc1-65dcda1ecbcb/mzi.klximtlq.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Madonna",
+  "title": "Like a Prayer",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0b/23/82/0b238289-52e2-2107-5531-181836267ed2/mzaf_6726729811402686020.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/20/3c/f5/203cf53d-689e-528f-29d7-ba33758254aa/mzi.rotbotfl.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Whitney Houston",
+  "title": "I Will Always Love You",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/03/d2/1a/03d21aca-c69e-09af-03ef-118004e68ab5/mzaf_17408932698913708736.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/82/f3/e9/82f3e968-8174-c5eb-7fc5-36384d050129/dj.mdauihuy.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Whitney Houston",
+  "title": "I Wanna Dance with Somebody",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/07/34/9f/07349f4f-02f2-a141-0279-ef56d539518c/mzaf_7873113168844303006.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/f0/ce/8a/mzi.cypbonzv.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Celine Dion",
+  "title": "My Heart Will Go On",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0d/2e/a9/0d2ea9b0-2a97-f4c4-a281-7397fc51666e/mzaf_7167897467950688773.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/25/b5/f5/25b5f570-73aa-d037-fbe0-921989de6271/196871888974.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Britney Spears",
+  "title": "...Baby One More Time",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2a/ef/e5/2aefe5c7-e83b-07b1-227e-117347aa3006/mzaf_11333878250757508664.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/51/73/28/5173280b-9b5e-c5e4-d3f8-a2612d044543/888880423368.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Britney Spears",
+  "title": "Oops!... I Did It Again",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d8/fa/77/d8fa770b-a342-c0e9-9af2-8807c8e236b8/mzaf_16428789446546576226.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d5/9d/97/d59d9769-1369-854f-1681-4901a6d8361b/012414170422.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Backstreet Boys",
+  "title": "I Want It That Way",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/12/cd/f8/12cdf81c-f174-cd45-9a56-9b2388df9e63/mzaf_2642298639219088626.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/5f/6b/e9/5f6be919-1b9e-30ef-45b7-cc27fc428fd5/012414167224.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "*NSYNC",
+  "title": "Bye Bye Bye",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6a/a8/c2/6aa8c264-c7f8-5db7-4b52-808abf96156d/mzaf_15046152716316545247.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/36/22/d6/3622d665-873c-57b8-392b-971292e6086f/012414170224.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Shakira",
+  "title": "Hips Don't Lie",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ac/c7/61/acc7619f-c1e3-e0a5-df9b-0329a35af062/mzaf_13106936727189536738.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0d/b5/8a/0db58a8b-7b17-dd53-3464-116a415d0f49/196872648836.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Shakira",
+  "title": "Whenever, Wherever",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/03/db/c9/03dbc935-12c2-4922-51ff-76170883753a/mzaf_13989672290091509449.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c5/4b/ff/c54bffa0-2333-1a55-e67e-a9c640e06f6f/mzi.hwxgzhsl.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Rihanna",
+  "title": "Umbrella",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7b/45/22/7b452241-882c-409b-3a9b-23306b14286a/mzaf_8588243939716013218.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2b/c0/81/2bc081c8-25f0-ba43-d451-587a54613778/16UMGIM59202.rgb.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Rihanna",
+  "title": "Diamonds",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/26/97/fb/2697fb36-8ef2-9d18-0a2e-6545947b4445/mzaf_9032202105098805603.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a0/1a/10/a01a1080-7b1d-e475-a03c-394e5cbba66c/12UMGIM53876.rgb.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Rihanna",
+  "title": "Don't Stop the Music",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f6/5b/0d/f65b0d9e-ad88-c617-94a8-de4cf6579dff/mzaf_4611312496171288825.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2b/c0/81/2bc081c8-25f0-ba43-d451-587a54613778/16UMGIM59202.rgb.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Rihanna",
+  "title": "We Found Love",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b4/a5/c5/b4a5c537-2905-d0ae-379d-3a5455fa103b/mzaf_4638473164532547178.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/df/ae/a0/dfaea00c-95ab-cb5a-9c9f-a87a63902489/ticket.xoziirih.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Lady Gaga",
+  "title": "Poker Face",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/61/9b/d7/619bd728-a9c1-6103-b86c-7c6546dd4aed/mzaf_2541417899078252369.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/1b/35/8d/1b358d76-329d-d98e-db68-a0e4ec4038cb/11UMGIM03647.rgb.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Katy Perry",
+  "title": "Firework",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/27/3b/ab273b22-1eb1-dd49-5332-5ef70c35683b/mzaf_4912325324633099647.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c8/d3/42/c8d342af-26d9-3ec2-c511-e1eaf860e299/13UABIM57787.rgb.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Katy Perry",
+  "title": "I Kissed a Girl",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3b/1b/d0/3b1bd09c-d6b0-3e75-1320-1de8a72f80ec/mzaf_7111139930306995964.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/57/dc/18/57dc1854-4483-52b2-fe7c-8a221edf9e88/13UABIM48773.rgb.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Adele",
+  "title": "Rolling in the Deep",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4c/4f/03/4c4f032a-3d2b-853d-da81-996602355b42/mzaf_11625850023134180491.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/eb/ca/25/ebca2596-cd1e-b295-91a3-771c868d0a79/191404113868.png/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Adele",
+  "title": "Someone Like You",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/08/22/2e/08222e25-43f5-20e6-a442-b8127ac83368/mzaf_1689070223363740216.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/eb/ca/25/ebca2596-cd1e-b295-91a3-771c868d0a79/191404113868.png/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Ed Sheeran",
+  "title": "Shape of You",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/44/c7/4f/44c74f0d-72dc-6143-d4d0-ba14d661ca0d/mzaf_9566898362556366703.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/15/e6/e8/15e6e8a4-4190-6a8b-86c3-ab4a51b88288/190295851286.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Ed Sheeran",
+  "title": "Perfect",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c7/ba/bc/c7babc66-f598-aaa6-bcf6-307281795817/mzaf_16337361235117168274.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/15/e6/e8/15e6e8a4-4190-6a8b-86c3-ab4a51b88288/190295851286.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Bruno Mars",
+  "title": "Just the Way You Are",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/04/c9/ee/04c9eeea-24ca-2198-17ea-c1c1436cb953/mzaf_16637738980836746910.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/52/b1/45/52b1452b-229e-78db-231b-7b43fa0077cc/075679956491.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Mark Ronson",
+  "title": "Uptown Funk",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/91/99/1f/91991fe5-aa77-87e4-edbc-6d68c95e5f18/mzaf_10685317694850942114.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/7e/30/c5/7e30c572-aa47-5f7b-c6fd-42d50cd2c56d/886444959797.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "ROSÉ",
+  "title": "APT.",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7a/15/38/7a1538f3-f41a-a2eb-0f24-8eb6712ee043/mzaf_7740628412097685267.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2d/1a/7d/2d1a7d91-587e-0ceb-d434-327bd66d9e86/075679628312.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Billie Eilish",
+  "title": "bad guy",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c3/87/1f/c3871f7e-3260-d615-1c66-5fdca2c3a48f/mzaf_10721331211699880949.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1a/37/d1/1a37d1b1-8508-54f2-f541-bf4e437dda76/19UMGIM05028.rgb.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Dua Lipa",
+  "title": "Levitating",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/59/dc/4d/59dc4dda-93ff-8f1c-c536-f005f6ea6af5/mzaf_3066686759813252385.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/6c/11/d6/6c11d681-aa3a-d59e-4c2e-f77e181026ab/190295092665.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Dua Lipa",
+  "title": "New Rules",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/07/2e/84/072e84d4-2970-034b-0941-60c112f36a2b/mzaf_5630674587159822008.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/31/33/cf/3133cffc-4b77-f3c6-3ee3-5c9b6cfb6bd4/190295806675.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Miley Cyrus",
+  "title": "Flowers",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/68/9e/f7/689ef7fe-14fe-a846-c87f-7d3b2d6344b1/mzaf_4167137058064023087.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/8c/67/ff/8c67ff91-31c3-3fef-1884-ce3ec89f3af4/196589946874.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Pharrell Williams",
+  "title": "Happy",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/cd/7c/bfcd7c4b-b11c-b375-f6a3-63c860b07132/mzaf_11249934828225316946.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/96/82/ef/9682ef96-5769-74aa-55ff-9d4404edebd2/DM2_FINAL_COVER.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Maroon 5",
+  "title": "Sugar",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1b/3f/68/1b3f68e0-3c42-f367-cd0f-e46c746e0668/mzaf_15052021441666328650.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/b7/25/76/b72576f1-072e-3da2-60d5-2724a9bccf4a/14UMGIM31673.rgb.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Maroon 5",
+  "title": "Moves Like Jagger",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1a/e8/be/1ae8bea8-8962-8168-80d5-65bf3b1478ba/mzaf_471500839444486606.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/61/53/15/61531592-3e8b-1e85-b434-73a991d8143c/14UMGIM27067.rgb.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Coldplay",
+  "title": "Viva la Vida",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/30/8e/a3308eed-d8b7-e0b3-f09d-5e1b0f4d660a/mzaf_8517946447501075134.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/52/aa/85/52aa851f-15b7-6322-f91f-df84b15b7b19/190295978044.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Imagine Dragons",
+  "title": "Believer",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c0/3f/36/c03f367a-b66b-fd0a-a54c-30f8250c4410/mzaf_12768434238801682952.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/11/7a/b8/117ab805-6811-8929-18b9-0fad7baf0c25/17UMGIM98210.rgb.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Linkin Park",
+  "title": "In the End",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d9/33/34/d933341d-ba95-dc3b-11a3-34d6632dd62e/mzaf_10942671303595386057.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/53/a7/7f/53a77fab-c54c-a57b-8130-248fc12d0c80/093624948995.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Europe",
+  "title": "The Final Countdown",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d3/5b/d9/d35bd9a3-d105-95d8-ba29-0f5c6b8e764b/mzaf_7609183394807520180.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/00/4d/a9/004da9d2-9b4f-99f4-d396-72ec786fb88c/696998575721.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Los del Río",
+  "title": "Macarena",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e3/0b/7b/e30b7b58-69f5-4b3d-11b4-b595db9f7dfc/mzaf_16542795090465388372.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/5e/59/3f/5e593f6a-9049-b5da-487a-d12e1d481355/886448318125.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Las Ketchup",
+  "title": "The Ketchup Song",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ce/42/6e/ce426ea6-8e50-e9dd-14fe-f9f9c07a624a/mzaf_1403537497378285392.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/05/56/27/05562700-1d3a-0f27-9fa3-1fd9cdd05f9f/192562272527.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Aqua",
+  "title": "Barbie Girl",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3d/b7/7d/3db77df0-d9a3-b60e-0714-41fd79b9ebff/mzaf_3692738463507322199.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/77/57/ba/7757ba77-0163-a195-950b-95786aa7a90e/17UMGIM98492.rgb.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Vengaboys",
+  "title": "Boom, Boom, Boom, Boom!!",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e0/11/4f/e0114f77-aa86-cdd1-adbb-914de95d9792/mzaf_13697406167324350185.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/46/f0/81/46f08113-0358-e0c4-c9d6-df2594d49fec/23UMGIM77922.rgb.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Ricky Martin",
+  "title": "Livin' la Vida Loca",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/08/a7/cb/08a7cb6d-0618-3c01-6b80-2b92aaca7406/mzaf_15654413058067067771.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ab/3c/ed/ab3cedd0-03a6-0802-ec42-2f48c4eb118c/074646989128.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Gala",
+  "title": "Freed from Desire",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8a/a6/ed/8aa6edd7-c6b8-a99a-d5ee-d092e1460e9d/mzaf_12498017299340318780.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/70/a3/33/70a333a9-29d8-bfde-fe2d-79d2a9a72518/mzi.hroawrfd.tif/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Avicii",
+  "title": "Wake Me Up",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/68/1e/60/681e601f-e1f2-4ebb-37de-adf00bdf57b6/mzaf_8266263075137964740.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/18/5b/1e/185b1ef5-5d97-19d8-aebf-8e29e41874ef/13UAAIM59255.rgb.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "David Guetta",
+  "title": "Titanium",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/45/dd/8f/45dd8ffc-0164-1f70-c53d-bf91a1d80b1a/mzaf_3092057092144618662.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/99/b4/7b/99b47bd8-2b22-e1ef-2e60-c5147f27a861/dj.thrvmjqj.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "LMFAO",
+  "title": "Party Rock Anthem",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fe/63/a1/fe63a1b8-091f-9d45-594f-bb982166297f/mzaf_8877172162075707701.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/21/d9/07/21d9076e-a52c-4f94-5176-011a9ec878e7/11UMGIM14032.rgb.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Cher",
+  "title": "Believe",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9c/52/d8/9c52d83d-242e-abc4-68fc-273eeb8f0358/mzaf_10714034642820090237.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/bb/90/f3/bb90f392-b78d-f180-ba6b-f04d2d1e62fd/s05.kfnyrece.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Tina Turner",
+  "title": "The Best",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d7/29/28/d7292843-4fa2-d51d-1fa6-457c945d681e/mzaf_10620094978141232841.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/91/a9/3d/91a93dd8-b591-6aab-21b7-da5669f61a9c/dj.glozlwoq.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Ray Parker Jr.",
+  "title": "Ghostbusters",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/70/1f/f1/701ff165-58e2-75eb-464b-fec3483f93bd/mzaf_15159076127980316987.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9a/70/43/9a704362-976d-ec4b-0367-54d368cb0ef8/886445902204.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Måneskin",
+  "title": "Beggin'",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/76/5f/db/765fdb18-6421-bf37-813d-fd00f14fbfd4/mzaf_5193356525080895049.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/67/08/e0/6708e014-c1be-76b1-c520-a6567bf946a2/886446867755.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Tones And I",
+  "title": "Dance Monkey",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/43/1a/32/431a3203-7e62-c7b1-0377-824aded16096/mzaf_7471896698419931094.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/87/ed/42/87ed4279-d8d7-840f-90b5-2bffe34699ef/075679839237.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Lou Bega",
+  "title": "Mambo No. 5",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/95/12/14/951214ff-a3f2-7b9c-094c-385b382b5a14/mzaf_6010878480642586774.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/68/59/96/68599610-92f1-4400-8db3-4e794e2f2757/886446819020.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Usher",
+  "title": "Yeah!",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/94/52/3c/94523c88-f5f9-16f4-dbd7-f284ca168048/mzaf_7184891920196479048.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/02/c6/e1/02c6e1cd-8d57-97b4-6ef1-77d2be004509/mzi.sjrqsmrq.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Alicia Keys",
+  "title": "If I Ain't Got You",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6e/9a/1a/6e9a1a17-c620-b047-91bb-d4ef4d28aac2/mzaf_5457671003416994461.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c2/07/c6/c207c6ee-e3f1-cad2-1259-69a3ebd08b5c/828765571227.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Alicia Keys",
+  "title": "No One",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ef/30/f2/ef30f2cf-b3bf-752f-5809-cadaf1a15fe3/mzaf_18259142165614061591.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c7/88/df/c788dffe-d06f-8923-ad61-a6194daf6616/888880809919.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Beyoncé",
+  "title": "Halo",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bc/cf/16/bccf164e-fa68-11c2-5e03-f87ca8e6e637/mzaf_13683091017583481694.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/35/0f/55/350f55da-2104-162a-5872-cb35fef30410/mzi.morbeoaw.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Beyoncé",
+  "title": "Single Ladies",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3b/27/a3/3b27a332-48ee-a5b1-1ce5-4b067850f6e6/mzaf_7719939820293883536.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/35/0f/55/350f55da-2104-162a-5872-cb35fef30410/mzi.morbeoaw.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Destiny's Child",
+  "title": "Say My Name",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/b5/e9/04b5e9fa-35a0-73ea-e79f-2ceac7a19b88/mzaf_15538400809119445402.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c9/29/74/c92974ce-2bdd-4b86-a261-01adc901bb65/mzi.cmambura.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Destiny's Child",
+  "title": "Survivor",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9e/95/68/9e956830-e466-64b0-e719-546d815ef2c5/mzaf_6331976939945965822.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/67/1c/f9/mzi.giffxgjz.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "TLC",
+  "title": "No Scrubs",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/59/d7/cb/59d7cbad-8695-6bef-5784-05d678ad22ad/mzaf_10240892877744551995.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d0/94/0f/d0940f87-3c4e-4e47-7ca8-86272fc93aab/dj.egyjyybr.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Mariah Carey",
+  "title": "We Belong Together",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ec/a2/03/eca20372-e62e-a279-2fe9-118f19f03157/mzaf_3519549200001384487.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/34/66/31/346631f0-dc0e-500f-7cb8-537e7523e022/15UMGIM78299.rgb.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Ne-Yo",
+  "title": "So Sick",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/49/c4/f6/49c4f6d2-dd60-d191-dfc9-e9e35c53fbbe/mzaf_9590657713580154224.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f1/37/c5/f137c5cc-c6c0-cdf3-909f-6800c3e4e31c/06UMGIM17731.rgb.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Black Eyed Peas",
+  "title": "I Gotta Feeling",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/88/5e/6a/885e6adb-f307-d849-a3e0-47280088b5a4/mzaf_12588254824919596992.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/42/fc/47/42fc4794-3c69-8c00-e528-1c7e92b5ac93/09UMGIM13833.rgb.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Black Eyed Peas",
+  "title": "Where Is the Love?",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/59/ed/6e/59ed6e29-eef4-1ada-6e4a-1a60fa1e7d30/mzaf_6832991249166311292.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/05/a3/a1/05a3a1aa-c472-a7f2-4d8b-9eacff8a1e43/22UMGIM30753.rgb.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Jennifer Lopez",
+  "title": "Let's Get Loud",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/83/67/b6/8367b6c9-409f-5715-297a-8ae487eb810b/mzaf_490135022279424240.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c7/f4/6d/c7f46dbd-bc8d-7a7a-cf66-4b96dc59e105/888880316592.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Jennifer Lopez",
+  "title": "On the Floor",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b7/c2/9f/b7c29f2a-4d89-1dba-8484-14ff71ef8a81/mzaf_10145980146387884095.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9d/9d/f6/9d9df66b-bdee-ce42-45bd-30ac44bc536b/11UMGIM10446.rgb.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Justin Timberlake",
+  "title": "Cry Me a River",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f9/2f/13/f92f132d-8336-b7af-cbd6-aa62a78d0fbc/mzaf_13014445371283907307.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f9/76/d2/f976d242-4e68-1919-6576-ef4c869c077a/dj.umvqrvup.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Justin Timberlake",
+  "title": "Can't Stop the Feeling!",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/86/41/2d/86412d20-2f4d-39fc-221b-3f643d7c99c6/mzaf_9909715182585785919.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/68/19/43/68194388-efa7-3afe-8a15-a4c3eebef1f6/886445915211.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Nelly Furtado",
+  "title": "Say It Right",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0a/30/b7/0a30b7af-6624-e880-9e25-ac1754f3d183/mzaf_11689621448438519627.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/20/f2/be/20f2be1f-716d-a2df-913e-1aff99c08619/06UMGIM31170.rgb.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "OutKast",
+  "title": "Hey Ya!",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7b/90/59/7b9059ba-a8f2-2540-5bbb-d63a178bd8ce/mzaf_1797078659976130902.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/71/ae/6a/71ae6a46-99a6-e9d8-d7f3-41c0f2df45c4/196872579123.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "50 Cent",
+  "title": "In da Club",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/6a/04/6e6a0436-3bd4-1f71-02df-6bcffe76e636/mzaf_3291234595362168142.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/6e/56/af/6e56af83-bdff-56c2-7c6a-b30cd0d356ce/06UMGIM08757.rgb.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Chris Brown",
+  "title": "Forever",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/44/76/c5/4476c50f-564f-6223-f634-48d3cf5dd01b/mzaf_2244398681183380140.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e5/b3/13/e5b313e6-e6f9-7f5b-9c9c-0921ecc381c9/196589263377.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Craig David",
+  "title": "7 Days",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/06/26/16/0626163d-e28f-0836-1e6d-217e3b00cc0f/mzaf_3807673241148083246.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/13/f0/e0/13f0e07e-2879-3e00-8284-bb9d81a57400/886446379388.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Justin Bieber",
+  "title": "Baby",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/89/66/d3/8966d3cb-68eb-5f2c-fef8-4ac420721387/mzaf_3044382270474258872.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b9/0a/b4/b90ab45a-07b1-0bcc-331c-c496a21d07e4/10UMGIM01134.rgb.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Justin Bieber",
+  "title": "Sorry",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/66/eb/29/66eb29c0-c2f9-d9df-8af3-3bf2562c9d7c/mzaf_4099789285264521999.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/75/11/84/751184b0-77df-1eff-bb20-dac03247425d/15UMGIM59808.rgb.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Taylor Swift",
+  "title": "Shake It Off",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/11/d5/6d/11d56d4a-ce23-e793-8681-70dc4d35d931/mzaf_5886436202259848624.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a7/98/d8/a798d867-344d-2bf2-fbfe-d2d1412dcef8/14UMDIM03793.rgb.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Taylor Swift",
+  "title": "Blank Space",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/79/55/b1/7955b10c-6cb6-462a-861c-8e5cbcacfb76/mzaf_3395570742482345989.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a7/98/d8/a798d867-344d-2bf2-fbfe-d2d1412dcef8/14UMDIM03793.rgb.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Ariana Grande",
+  "title": "7 rings",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d5/c8/f3/d5c8f31b-1c8f-93ed-e78b-8c0bce3e8b66/mzaf_14456154925680073521.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/bb/69/07/bb6907de-8ad4-970b-3311-121320e1bf9c/19UMGIM03691.rgb.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Ariana Grande",
+  "title": "thank u, next",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/89/96/16/8996169e-2309-a298-f6f0-e7c52fe8e176/mzaf_590631660224715451.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/bb/69/07/bb6907de-8ad4-970b-3311-121320e1bf9c/19UMGIM03691.rgb.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Sabrina Carpenter",
+  "title": "Espresso",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/99/da/ff/99daffce-cdde-59c6-5ae0-7f922ce411a8/mzaf_5621292401829922816.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a1/1c/ca/a11ccab6-7d4c-e041-d028-998bcebeb709/24UMGIM61704.rgb.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Harry Styles",
+  "title": "As It Was",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/67/10/16/67101606-3869-ca44-6c03-e13d6322cb51/mzaf_1135399237022217274.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2a/19/fb/2a19fb85-2f70-9e44-f2a9-82abe679b88e/886449990061.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "One Direction",
+  "title": "What Makes You Beautiful",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c4/a6/fa/c4a6fa2b-710c-4eee-c32d-583ae013d99d/mzaf_9620667473679053888.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c3/d4/76/c3d4765f-006e-c9ac-6b83-50ae04894eff/dj.dqbxwvpe.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Carly Rae Jepsen",
+  "title": "Call Me Maybe",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5e/0b/c4/5e0bc4b4-51fb-c992-4953-8cc13ecfb773/mzaf_4904797060238555261.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/14/54/19/145419b2-96f6-fc9e-3110-fbdc78022df6/12UMGIM48177.rgb.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Sia",
+  "title": "Chandelier",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f0/de/66/f0de661c-299a-b7ae-80d9-4f35f79875b1/mzaf_10598240417031133475.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/00/bf/72/00bf72a2-3e50-e5e7-ae78-dc35bbf9bcda/886444578219.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Lewis Capaldi",
+  "title": "Someone You Loved",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e5/c8/17/e5c817e2-7830-091f-8686-d6276d5beaeb/mzaf_5586826958480073790.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/92/d7/8f/92d78fb1-df3d-049e-c81d-7022808b151f/19UMGIM02973.rgb.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Olivia Rodrigo",
+  "title": "drivers license",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/36/62/61/366261be-0996-d73d-de6f-03417867c800/mzaf_8201528327761821135.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/02/ed/8c/02ed8cab-c089-2fdd-7ce6-ab334a9a4e19/21UMGIM26093.rgb.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "SZA",
+  "title": "Kill Bill",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/45/2b/ea/452bead6-c7f5-82d4-f5f7-ec876014b4cc/mzaf_2905911853279084717.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/bd/3b/a9/bd3ba9fb-9609-144f-bcfe-ead67b5f6ab3/196589564931.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "The Weeknd",
+  "title": "Can't Feel My Face",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e0/4d/65/e04d6546-d5ae-28bf-51fa-e4e54d737c2f/mzaf_17329746342766146939.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/30/05/1e/30051e57-a63a-3acc-4b30-42568293f5f7/15UMGIM36514.rgb.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "George Michael",
+  "title": "Careless Whisper",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7c/bb/d8/7cbbd80c-29a1-6142-d0f3-de33e8569a0e/mzaf_12978360432335063808.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/89/46/95/8946959a-e959-f22d-ced2-745feb799454/mzm.upagbaeg.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Wham!",
+  "title": "Wake Me Up Before You Go-Go",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/59/d0/df/59d0df1f-b9b0-c1f0-d27e-ad59ee9fe1fa/mzaf_15629855503092199047.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ee/49/ac/ee49accc-78bd-bcdb-1aff-c40c1ac3ccc4/074643959520.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Cyndi Lauper",
+  "title": "Girls Just Want to Have Fun",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/95/1d/ed/951ded3d-4e31-1452-42b6-cc36070a2204/mzaf_10794841548233618528.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/8a/8c/13/8a8c13e0-06af-1710-7b7d-ebec65fb8361/074643893022.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Pet Shop Boys",
+  "title": "It's a Sin",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/05/59/69/0559699e-747a-4fc6-6cef-60b35a632d92/mzaf_4015679991296459537.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/37/95/1a/37951a3d-6f9b-b5fc-fdac-e4818029ba00/5054197358579.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Depeche Mode",
+  "title": "Enjoy the Silence",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/eb/ea/96/ebea965e-31b5-b75d-9e9b-260e35a7013c/mzaf_11893712329603215445.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/a1/67/9c/a1679c06-1050-239c-bd3a-c374f7c6459e/886449952601.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Ace of Base",
+  "title": "All That She Wants",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/74/12/ef/7412ef7a-8eb0-9a84-6fbb-6f08273cc2b9/mzaf_2390743377101476865.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/45/d9/df/45d9dfe2-d024-3387-58e9-9ad921d181d6/cover.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Robbie Williams",
+  "title": "Feel",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/22/f8/15/22f81532-b420-8d55-2d2a-d69cdd0eb156/mzaf_8944882021961011306.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/16/1f/d7/161fd73a-0c0e-90c4-a9b0-1229d139f2de/13UABIM56249.rgb.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Kylie Minogue",
+  "title": "Can't Get You Out of My Head",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/4d/37/614d37a5-4ee8-48aa-c302-3550a2abf0e0/mzaf_2068714512784676202.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/2d/27/f4/2d27f445-abf6-f360-f56a-683b65c9b842/dj.hhpuvuwv.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "world",
+  "artist": "Enrique Iglesias",
+  "title": "Bailando",
+  "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ea/8d/6f/ea8d6fb5-d980-f295-62b0-3fbc7b78188e/mzaf_10172751316776147095.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c7/18/3e/c7183ef7-49f1-8941-03cf-ad17ca8b97ea/00602537854097.rgb.jpg/600x600bb.jpg"
+ },
+ {
+  "g": "ny",
+  "artist": "Лариса Долина",
+  "title": "Три белых коня",
+  "yt": "eRB45a3gCb4",
+  "start": 28,
+  "cover": "https://i.ytimg.com/vi/eRB45a3gCb4/hqdefault.jpg"
+ },
+ {
   "g": "ny",
   "artist": "Ольга Рождественская",
   "title": "Песенка о снежинке",
   "yt": "EaOu9c_WR7c",
   "start": 5,
   "cover": "https://i.ytimg.com/vi/EaOu9c_WR7c/hqdefault.jpg"
+ },
+ {
+  "g": "ny",
+  "artist": "Валентина Толкунова",
+  "title": "Кабы не было зимы",
+  "yt": "SSDbxTteIVw",
+  "start": 8,
+  "cover": "https://i.ytimg.com/vi/SSDbxTteIVw/hqdefault.jpg"
  }
 ]
