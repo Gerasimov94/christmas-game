@@ -1,0 +1,62 @@
+/* «Мандариновый огонёк»: общие переменные и детали. Шрифты лежат локально. */
+@font-face { font-family: 'Dela Gothic One'; src: url(fonts/dela-cyrillic.woff2) format('woff2'); font-display: swap; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: 'Dela Gothic One'; src: url(fonts/dela-latin.woff2) format('woff2'); font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Golos Text'; src: url(fonts/golos-cyrillic.woff2) format('woff2'); font-weight: 400 900; font-display: swap; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: 'Golos Text'; src: url(fonts/golos-latin.woff2) format('woff2'); font-weight: 400 900; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+:root {
+  --fir: #0F4033; --fir-deep: #0A2C24; --tangerine: #FF7A1A; --berry: #A3153A;
+  --night: #17305E; --ice: #BFE3EA; --cream: #FFF3DC; --ink: #1C1410; --gold: #FFC23C;
+  --a0: #CF1F48; --a1: #2A6BD6; --a2: #168A57; --a3: #FF9420; /* = ANSWER_COLORS */
+  --head: 'Dela Gothic One', 'Arial Black', 'Helvetica Neue', system-ui, sans-serif;
+  --body: 'Golos Text', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --bg: var(--fir); --bg2: var(--fir-deep); --accent: var(--gold);
+}
+
+/* Фон и акцент по раунду: body[data-round]. --bg поле, --bg2 тёмные вырезки на нём, --accent заголовки */
+[data-round=music]     { --bg: #A3153A; --bg2: #7A0C2A; --accent: #FFC23C; }
+[data-round=ytmusic]   { --bg: #7A0C2A; --bg2: #560519; --accent: #FF9420; }
+[data-round=who]       { --bg: #17305E; --bg2: #0E2145; --accent: #FFC23C; }
+[data-round=tug]       { --bg: #1D6F8C; --bg2: #12516A; --accent: #FFF3DC; }
+[data-round=likely]    { --bg: #C93A1E; --bg2: #98260F; --accent: #FFC23C; }
+[data-round=stopwatch] { --bg: #12203F; --bg2: #0A142B; --accent: #FF9420; }
+[data-round=draw]      { --bg: #2C5A3C; --bg2: #1D4229; --accent: #FFC23C; }
+[data-round=mytrack]   { --bg: #0E5A5C; --bg2: #084244; --accent: #FF9420; }
+[data-round=trivia]    { --bg: #0F4033; --bg2: #0A2C24; --accent: #FFC23C; }
+[data-round=potato]    { --bg: #B8480C; --bg2: #86310A; --accent: #FFC23C; }
+[data-round=quip]      { --bg: #8C1F4F; --bg2: #651237; --accent: #BFE3EA; }
+[data-round=simon]     { --bg: #0A2C24; --bg2: #061C17; --accent: #FFC23C; }
+[data-round=reaction]  { --bg: #7E1224; --bg2: #5A0A18; --accent: #FFF3DC; }
+[data-round=number]    { --bg: #245C86; --bg2: #174465; --accent: #FFC23C; }
+
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; font-family: var(--body); font-weight: 500; color: var(--cream); background: var(--bg); -webkit-font-smoothing: antialiased; }
+h1, h2, h3, .head { font-family: var(--head); font-weight: 400; line-height: 1.08; margin: 0; text-wrap: balance; }
+button, input, textarea { font: inherit; color: inherit; }
+.shape { display: block; width: 100%; height: 100%; }
+
+/* Шар: вырезан из бумаги, кремовый контур, снизу полутень. Размер — --s, цвет — --c */
+.ball { --c: var(--gold); --s: 48px; position: relative; display: inline-grid; place-items: center; flex: none; width: var(--s); height: var(--s);
+  border-radius: 50%; background: var(--c); border: calc(var(--s) * .055) solid var(--cream);
+  box-shadow: inset calc(var(--s) * -.07) calc(var(--s) * -.09) 0 rgba(28, 20, 16, .2); vertical-align: middle; }
+.ball::before { content: ''; position: absolute; left: 50%; top: calc(var(--s) * -.2); width: calc(var(--s) * .26); height: calc(var(--s) * .17); transform: translateX(-50%);
+  background: var(--gold); border-radius: calc(var(--s) * .05) calc(var(--s) * .05) 0 0; box-shadow: inset 0 calc(var(--s) * -.05) 0 rgba(28, 20, 16, .25); }
+.ball-band { background: linear-gradient(rgba(255, 243, 220, .42), rgba(255, 243, 220, .42)) 50% 50% / 100% 26% no-repeat, var(--c); }
+.ball > .ball-e { position: relative; font-weight: 400; font-size: calc(var(--s) * .56); line-height: 1; font-family: 'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif; }
+.ball-off { filter: grayscale(1); opacity: .5; }
+
+/* Кнопка: бумажная плашка с твёрдой тенью */
+.btn { appearance: none; border: 0; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: .5em; min-height: 56px; padding: .7em 1.3em;
+  font-family: var(--head); font-size: 1.1em; line-height: 1.1; text-align: center; color: var(--ink); background: var(--gold); border-radius: .7em; box-shadow: 0 .28em 0 rgba(28, 20, 16, .4);
+  transition: transform .08s, box-shadow .08s; -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+.btn:active { transform: translateY(.22em); box-shadow: 0 .06em 0 rgba(28, 20, 16, .4); }
+.btn:disabled { opacity: .45; cursor: default; }
+.btn:focus-visible { outline: 3px solid var(--ice); outline-offset: 3px; }
+.btn-main { background: var(--tangerine); }
+.btn-quiet { background: transparent; color: inherit; box-shadow: inset 0 0 0 2px currentColor; }
+
+.card { background: var(--cream); color: var(--ink); border-radius: 1.1em; padding: 1.1em; box-shadow: 0 .35em 0 rgba(28, 20, 16, .28); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
