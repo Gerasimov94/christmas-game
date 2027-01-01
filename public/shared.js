@@ -40,7 +40,7 @@ const QUEUED = new Set(['join', 'facts', 'track', 'ans', 'draft', 'vote']);
  * → { send(msg) → bool, reconnect(), close() }
  */
 export function connect({ hello, onState, onTick, onErr, onStatus }) {
-  let ws = null, tries = 0, stopped = false, status = '', retryT = 0, lostT = 0, openT = 0, hiddenAt = 0, queue = [];
+  let ws = null, tries = 0, stopped = false, status = '', retryT = 0, lostT = 0, openT = 0, hiddenAt = 0, heardAt = 0, pingAt = 0, beatAt = Date.now(), queue = [];
 
   const setStatus = (s) => { if (s !== status) { status = s; onStatus?.(s); } };
   const down = () => { if (!lostT) lostT = setTimeout(() => setStatus('lost'), 800); };
@@ -63,15 +63,18 @@ export function connect({ hello, onState, onTick, onErr, onStatus }) {
     const first = typeof hello === 'function' ? hello() : hello;
     if (!first) return;
     try { ws = new WebSocket(`${location.protocol === 'https:' ? 'wss' : 'ws'}://${location.host}/ws`); } catch { return retry(); }
+    pingAt = 0;
     openT = setTimeout(retry, 6000); // рукопожатие зависло
     ws.onopen = () => {
-      clearTimeout(openT);
+      // Таймер openT продолжает идти: соединение могло открыться и тут же заглохнуть
+      heardAt = Date.now(); pingAt = 0;
       ws.send(JSON.stringify(first));
       const now = Date.now();
       const list = queue; queue = [];
       for (const it of list) if (now - it.at < 15000) ws.send(it.m);
     };
     ws.onmessage = (e) => {
+      clearTimeout(openT); heardAt = Date.now(); pingAt = 0;
       let m; try { m = JSON.parse(e.data); } catch { return; }
       if (m.t === 'state') {
         tries = 0; clearTimeout(lostT); lostT = 0; setStatus('open');
@@ -93,9 +96,24 @@ export function connect({ hello, onState, onTick, onErr, onStatus }) {
   document.addEventListener('visibilitychange', () => {
     if (document.hidden) hiddenAt = Date.now();
     else if (ws?.readyState !== 1 || Date.now() - hiddenAt > 3000) wake();
+    else probe();
   });
   addEventListener('online', wake);
   addEventListener('pageshow', (e) => { if (e.persisted) wake(); });
+
+  // Браузер не всегда сообщает, что страница проснулась, а мёртвый сокет может часами выглядеть открытым.
+  // Поэтому сами спрашиваем сервер «ты тут?» и переподключаемся, если он молчит
+  const ping = () => { if (ws?.readyState === 1 && !pingAt) { pingAt = Date.now(); ws.send('{"t":"ping"}'); } };
+  function probe() { if (!stopped && Date.now() - heardAt > 1000) ping(); }
+  setInterval(() => {
+    const now = Date.now(), slept = now - beatAt > 5000; // таймеры стояли: телефон спал
+    beatAt = now;
+    if (stopped || document.hidden || !ws) return;
+    if (slept || (pingAt && now - pingAt > 3000)) return wake();
+    if (now - heardAt > 4000) ping();
+  }, 1000);
+  for (const n of ['focus', 'pageshow', 'pointerdown']) addEventListener(n, probe, { passive: true });
+  document.addEventListener('resume', wake);
 
   open();
   return {

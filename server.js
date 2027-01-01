@@ -169,7 +169,8 @@ wss.on('connection', (ws, req) => {
     try { m = JSON.parse(data) } catch { return }
     if (!isObj(m) || typeof m.t !== 'string') return
     try {
-      if (m.t === 'hello') hello(c, m, ip)
+      if (m.t === 'ping') c.send({ t: 'pong' }) // клиент проверяет, жив ли сокет
+      else if (m.t === 'hello') hello(c, m, ip)
       else c.room?.handle(c, m)
     } catch (e) { console.error(`[${c.room?.code}] сообщение ${m.t.slice(0, 20)}:`, e) }
   })
