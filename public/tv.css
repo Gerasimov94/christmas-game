@@ -175,3 +175,6 @@ figcaption { display: flex; align-items: center; gap: .5rem; margin-top: .5rem; 
 .mus { position: absolute; left: 3.5rem; bottom: 1.2rem; z-index: 3; background: var(--bg2); color: var(--cream); font-size: 1.5rem; font-weight: 700; padding: .5rem 1.2rem; border-radius: 1rem; cursor: pointer; } .mus.off { opacity: .6; }
 .st-back summary { cursor: pointer; font-size: 1.6rem; font-weight: 700; } .st-back form { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; margin-top: 1rem; } .st-back input { min-width: 0; font: 700 1.9rem var(--body); padding: .7rem 1rem; border: 0; border-radius: .9rem; text-transform: uppercase; background: #fff; color: var(--ink); } .st-back input::placeholder { text-transform: none; } .st-back .btn { grid-column: 1 / -1; } .st-side a { color: inherit; font-size: 1.5rem; }
 .st-back { background: var(--ink); color: var(--cream); padding: .9rem 1.2rem; border-radius: 1rem; }
+
+.h-ok { position: absolute; left: calc(50% + .9rem); top: 2.3rem; width: 2.3rem; height: 2.3rem; border-radius: 50%; background: #168A57; border: .25rem solid var(--cream); z-index: 2; display: grid; place-items: center; animation: pop .45s cubic-bezier(.3, 1.8, .5, 1) both; } .h-ok svg { width: 1.5rem; height: 1.5rem; } .hang.ready b { background: #168A57; color: #fff; }
+#lstat { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }

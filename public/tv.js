@@ -124,11 +124,12 @@ V.lobby = {
         e.style.cssText = `left:${x}%;top:${y}%;--sw:${(slot % 5) * -.7}s`;
         box.append(e);
       }
-      const h = `${ball(p, '4.3rem')}${p.host ? `<i class="h-crown">${art.crown}</i>` : ''}<b>${esc(p.name)}</b>`;
+      const h = `${ball(p, '4.3rem')}${p.host ? `<i class="h-crown">${art.crown}</i>` : ''}${p.ready ? '<i class="h-ok"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.6 4.6L19 7.5" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></i>' : ''}<b>${esc(p.name)}</b>`;
+      e.classList.toggle('ready', !!p.ready);
       if (e._h !== h) { e.innerHTML = h; e._h = h; }
     }
-    const n = s.players.length;
-    $('#lstat').innerHTML = !n ? 'Первый, кто войдёт, станет ведущим' : `На ёлке ${n} из 16. ${n < 2 ? 'Ждём ещё хотя бы одного' : `Начинает ведущий: <b>${esc((s.players.find((p) => p.host) || GHOST).name)}</b>`}`;
+    const n = s.players.length, on = s.players.filter((p) => p.on), idle = on.filter((p) => !p.ready), rd = on.length - idle.length;
+    $('#lstat').innerHTML = !n ? 'Первый, кто войдёт, станет ведущим' : `${rd && n > 1 ? '' : `На ёлке ${n} из 16. `}${n < 2 ? 'Ждём ещё хотя бы одного' : rd && idle.length ? `Готовы ${rd} из ${on.length}, ждём: <b>${idle.slice(0, 2).map((p) => esc(p.name)).join(', ')}${idle.length > 2 ? ` и ещё ${idle.length - 2}` : ''}</b>` : rd ? `Все готовы! Жми «Начать», <b>${esc((s.players.find((p) => p.host) || GHOST).name)}</b>` : `Начинает ведущий: <b>${esc((s.players.find((p) => p.host) || GHOST).name)}</b>`}`;
     const prog = s.config.rounds.map((id) => s.catalog.find((c) => c.id === id)).filter(Boolean);
     const ph = prog.map((c) => `<li><i>${art.emblem(c.id)}</i><span>${esc(c.title)}</span></li>`).join('');
     const pe = $('#prog'); if (pe._h !== ph) { pe.innerHTML = ph; pe._h = ph; pe.style.setProperty('--n', Math.max(9, prog.length)); }
@@ -509,7 +510,7 @@ function onState(s) {
   const old = S; S = s; back = null; setClock(s);
   if (s.code && s.key && (room?.code !== s.code || room?.key !== s.key || Date.now() - room.at > 60e3)) { room = { code: s.code, key: s.key, at: Date.now() }; mem.set(room); if (old && old.code !== s.code) key = ''; }
   if (Array.isArray(s.q?.seen)) seen.add(s.q.seen);
-  if (old && s.phase === 'lobby') s.players.forEach((p, i) => { if (!old.players.some((o) => o.id === p.id)) sfx.join(i); });
+  if (old && s.phase === 'lobby') s.players.forEach((p, i) => { if (!old.players.some((o) => o.id === p.id)) sfx.join(i); else if (p.ready && !old.players.some((o) => o.id === p.id && o.ready)) sfx.ready(); });
   if (menuId && (s.phase !== 'lobby' || !s.players.some((p) => p.id === menuId))) closeMenu();
   try { render(old); } catch (e) { console.error('render', e); }
   syncMedia(s); holdPause();

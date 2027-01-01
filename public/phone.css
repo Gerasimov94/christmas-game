@@ -271,3 +271,7 @@ canvas { display: block; width: min(100%, calc(100dvh - 330px)); width: min(100c
 .undo { display: block; margin: 8px auto 0; min-height: 44px; padding: 8px 20px; border: 2px solid currentColor; border-radius: 14px; font-weight: 700; color: inherit; }
 .again:empty { display: none; } .again p { margin: 0 0 8px; font-weight: 600; } .again > div { display: grid; gap: 8px; max-height: 236px; overflow-y: auto; }
 .again button { display: grid; grid-template-columns: 38px 1fr auto; align-items: center; gap: 10px; min-height: 54px; padding: 8px 14px 6px 10px; border-radius: 14px; background: var(--bg2); color: inherit; text-align: left; } .again b { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* готовность в лобби */
+.ldock { display: grid; gap: 10px; } .rdy.on { background: #168A57; color: #fff; box-shadow: 0 5px 0 rgba(28, 20, 16, .35); text-align: center; }
+.chip { position: relative; } .ok-b { position: absolute; top: 24px; left: calc(50% + 8px); width: 22px; height: 22px; border-radius: 50%; background: #168A57; color: #fff; border: 2px solid var(--cream); font: 800 12px/18px var(--body); text-align: center; }

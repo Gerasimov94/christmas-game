@@ -168,6 +168,7 @@ class Bot extends Client {
       const qs = [...(s.prompts ?? ['Мой бесполезный талант'])].sort(() => Math.random() - 0.5).slice(0, 3)
       this.send({ t: 'facts', list: qs.map(q => ({ q, a: pick(FACTS) + (GUEST ? '' : ` (${this.i}-${int(1e4)})`) })) })
       const t = tracks[(this.i * 7 + 3) % tracks.length]
+      this.send({ t: 'ready', on: true })
       this.send({ t: 'track', track: { title: t.title, artist: t.artist, audio: t.audio, cover: t.cover } })
     }
     const q = s.q

@@ -47,6 +47,7 @@ export const sfx = {
   fuse(k) { tone(500 + 500 * k, 0, .05, { v: .22, type: 'square' }); },
   go() { chord([784, 988, 1175], 0, .5, { v: .28, type: 'square' }); },
   bulb(i) { tone([330, 440, 554, 659][i], 0, .42, { v: .45 }); tone([330, 440, 554, 659][i] * 2, 0, .3, { v: .12, type: 'sine' }); },
+  ready() { [784, 1047, 1319].forEach((f, i) => tone(f, i * .08, .35, { v: .24 })); },
   up() { tone(660, 0, .1, { to: 880, v: .16, type: 'sine' }); },
   fanfare() {
     [[392, 0, .16], [523, .17, .16], [659, .34, .16], [784, .51, .34], [659, .87, .16], [784, 1.04, 1.1]].forEach(([f, t, d]) => { tone(f, t, d + .12, { type: 'sawtooth', v: .17 }); tone(f / 2, t, d + .12, { type: 'triangle', v: .28 }); });

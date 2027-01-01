@@ -582,7 +582,7 @@ function trackScreen(done) {
 }
 
 // ---------- лобби ----------
-const chip = (p, extra = '') => `<span class="chip${p.id === S.me.id ? ' self' : ''}">${ball(p, 44)}<small>${esc(p.name)}</small>${extra}</span>`;
+const chip = (p, extra = '') => `<span class="chip${p.id === S.me.id ? ' self' : ''}">${ball(p, 44)}${p.ready && S.phase === 'lobby' ? '<i class="ok-b">✓</i>' : ''}<small>${esc(p.name)}</small>${extra}</span>`;
 function lobby() {
   return {
     cls: 'lobby',
@@ -595,18 +595,20 @@ function lobby() {
       if (!m) return;
       put(r.querySelector('.thread'), ball({ ...m, on: true }, 112));
       put(r.querySelector('.hi'), `<h1>${esc(m.name)}</h1><small>изменить</small>`);
-      r.querySelector('.st').textContent = m.host ? 'Ты ведущий: собери всех и жми «Начать»' : host ? `Ждём, когда ${host.name} начнёт` : 'Ждём ведущего';
+      const live = S.players.filter((p) => p.on), wait = live.filter((p) => !p.ready);
+      r.querySelector('.st').textContent = !m.ready ? 'Всё заполнил? Жми «Готов», и на ёлке загорится галочка' : on > 1 && wait.length ? `Готовы ${on - wait.length} из ${on}. Ждём: ${wait.slice(0, 3).map((p) => p.name).join(', ')}${wait.length > 3 ? ` и ещё ${wait.length - 3}` : ''}` : m.host ? (on > 1 ? 'Все готовы. Жми «Начать игру»!' : 'Ты ведущий. Ждём остальных') : host ? `Ждём, когда ${host.name} начнёт` : 'Ждём ведущего';
       const f = S.myfacts?.length || 0, tr = S.mytrack;
       put(r.querySelector('[data-a=facts]'), `<small>Анкета</small><b>${f ? `${f} ${plural(f, 'ответ', 'ответа', 'ответов')}` : 'Заполнить'}</b>`);
       put(r.querySelector('[data-a=track]'), `<small>Песня вечера</small><b>${tr ? esc(tr.title) : 'Выбрать'}</b>`);
       const n = S.config.rounds.length;
       put(r.querySelector('.hostbox'), m.host ? `<button class="tile wide" data-a="rounds"><small>Программа</small><b>${n} ${plural(n, 'раунд', 'раунда', 'раундов')}, ${S.config.length === 'full' ? 'полная' : 'короткая'}</b></button>` : '');
       put(r.querySelector('.plh'), `<b>На ёлке ${S.players.length}</b>${m.host && S.players.length > 1 ? '<span>нажми на игрока, чтобы передать роль или удалить</span>' : ''}`);
-      sync(r.querySelector('.chips'), S.players.map((p) => ({ k: p.id, h: m.host ? `<button class="chip${p.id === m.id ? ' self' : ''}" data-a="p" data-id="${esc(p.id)}">${ball(p, 44)}<small>${esc(p.name)}</small></button>` : chip(p) })));
-      put(r.querySelector('.ldock'), m.host ? `<button class="btn btn-main" data-a="start" ${on < 2 ? 'disabled' : ''}>${on < 2 ? 'Нужен ещё хотя бы один игрок' : 'Начать игру'}</button>` : '');
+      sync(r.querySelector('.chips'), S.players.map((p) => ({ k: p.id, h: m.host ? `<button class="chip${p.id === m.id ? ' self' : ''}" data-a="p" data-id="${esc(p.id)}">${ball(p, 44)}${p.ready ? '<i class="ok-b">✓</i>' : ''}<small>${esc(p.name)}</small></button>` : chip(p) })));
+      put(r.querySelector('.ldock'), `<button class="btn rdy ${m.ready ? 'on' : 'btn-main'}" data-a="ready" aria-pressed="${m.ready}">${m.ready ? '✓ Готов' : 'Готов'}</button>` + (m.host ? `<button class="btn ${m.ready ? 'btn-main' : 'btn-quiet'}" data-a="start" ${on < 2 ? 'disabled' : ''}>${on < 2 ? 'Нужен ещё хотя бы один игрок' : 'Начать игру'}</button>` : ''));
     },
     acts: {
       swing(el) { buzz(12); const b = el; b.classList.remove('sw'); void b.offsetWidth; b.classList.add('sw'); },
+      ready() { const m = me(); if (!m) return; buzz(m.ready ? 10 : [20, 40, 30]); if (!C.send({ t: 'ready', on: !m.ready })) toast('Нет связи. Попробуй ещё раз'); },
       rename() { ob = 'name'; render(); },
       facts() { openSheet('facts'); }, track() { openSheet('track'); },
       rounds() { openSheet('rounds'); },
