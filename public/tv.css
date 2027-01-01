@@ -171,3 +171,6 @@ figcaption { display: flex; align-items: center; gap: .5rem; margin-top: .5rem; 
 #toast { position: fixed; z-index: 28; left: 50%; top: 2rem; transform: translate(-50%, -8rem); background: var(--ink); color: var(--cream); font-size: 1.9rem; font-weight: 700; padding: 1rem 2rem; border-radius: 1rem; transition: transform .3s; } #toast.on { transform: translate(-50%, 0); }
 .btn { min-height: 0; }
 .is-tv .s-title { margin-top: .2rem !important; }
+
+.mus { position: absolute; left: 3.5rem; bottom: 1.2rem; z-index: 3; background: var(--bg2); color: var(--cream); font-size: 1.5rem; font-weight: 700; padding: .5rem 1.2rem; border-radius: 1rem; cursor: pointer; } .mus.off { opacity: .6; }
+.st-back summary { cursor: pointer; font-size: 1.6rem; font-weight: 700; } .st-back form { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; margin-top: 1rem; } .st-back input { min-width: 0; font: 700 1.9rem var(--body); padding: .7rem 1rem; border: 0; border-radius: .9rem; text-transform: uppercase; background: #fff; color: var(--ink); } .st-back input::placeholder { text-transform: none; } .st-back .btn { grid-column: 1 / -1; } .st-side a { color: inherit; font-size: 1.5rem; }

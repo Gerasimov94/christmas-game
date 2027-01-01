@@ -53,12 +53,13 @@ const skey = (q) => q.id + ':' + q.stage;
 function submit(t, v) {
   const q = S.q, k = skey(q);
   if (sent.has(k)) return;
-  sent.set(k, { v, at: Date.now(), tries: 0 });
+  const mine = { v, at: Date.now(), tries: 0 };
+  sent.set(k, mine);
   C.send({ t, qid: q.id, v });
   buzz(18);
   const check = () => {
     const it = sent.get(k);
-    if (!it || !S?.q || skey(S.q) !== k || confirmed(S.q)) return;
+    if (!it || it !== mine || !S?.q || skey(S.q) !== k || confirmed(S.q)) return;
     if (status === 'open' && !S.paused) {
       if (it.tries++ < 2) C.send({ t, qid: q.id, v });
       else { sent.delete(k); toast('Ответ не дошёл. Нажми ещё раз'); render(); return; }
@@ -68,6 +69,16 @@ function submit(t, v) {
   setTimeout(check, 2500);
   render();
 }
+// Отменить можно, пока вопрос открыт. В играх на скорость отмены нет: вторая попытка была бы нечестной
+function unsend() {
+  const q = S?.q;
+  if (!q || q.stage === 'reveal' || S.paused) return;
+  if (!C.send({ t: 'undo', qid: q.id })) { toast('Нет связи. Попробуй ещё раз'); return; }
+  sent.delete(skey(q));
+  if (q.stage === 'vote') S.me.voted = null; else S.me.answer = null;
+  buzz(12); render();
+}
+const undoBtn = () => (S.q && !REAL.has(S.q.kind) ? `<button class="undo" data-a="unsend">${S.q.stage === 'vote' ? 'Отменить голос' : 'Отменить ответ'}</button>` : '');
 const confirmed = (q) => (q.stage === 'vote' ? S.me.voted : S.me.answer) != null && (q.stage === 'vote' ? S.me.voted : S.me.answer) !== false;
 const answered = (q) => confirmed(q) || sent.has(skey(q));
 const myValue = (q) => sent.get(skey(q))?.v ?? (q.stage === 'vote' ? S.me.voted : S.me.answer);
@@ -111,7 +122,7 @@ function sync(el, items) {
 function delegate(root, acts) {
   root.addEventListener('click', (e) => {
     const el = e.target.closest?.('[data-a]');
-    if (el && root.contains(el) && !el.disabled) acts()?.[el.dataset.a]?.(el, e);
+    if (el && root.contains(el) && !el.disabled) (el.dataset.a === 'unsend' ? unsend : acts()?.[el.dataset.a])?.(el, e);
   });
 }
 delegate(app, () => cur?.acts);
@@ -425,14 +436,19 @@ function nameScreen() {
   };
   return {
     cls: 'name',
-    html: `<h1>Кто ты сегодня?</h1><form novalidate><div class="who"><span class="myball">${ball({ emoji: emo, hue: last.hue ?? 1 }, 72)}</span><input class="inp big" maxlength="14" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="go" placeholder="Имя" aria-label="Имя" value="${esc(last.name || '')}"></div></form>
+    html: `<h1>Кто ты сегодня?</h1><div class="again"></div><form novalidate><div class="who"><span class="myball">${ball({ emoji: emo, hue: last.hue ?? 1 }, 72)}</span><input class="inp big" maxlength="14" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="go" placeholder="Имя" aria-label="Имя" value="${esc(last.name || '')}"></div></form>
       <div class="emos">${EMOJI.map((e) => `<button data-a="e" data-e="${e}" class="${e === emo ? 'on' : ''}">${e}</button>`).join('')}</div>
       <div class="dock"><button class="btn btn-main" data-a="go">Повесить мой шар</button></div>`,
     init(r) { r.querySelector('form').addEventListener('submit', (e) => { e.preventDefault(); go(r); }); },
-    upd(r) { const b = r.querySelector('[data-a=go]'); b.disabled = joining; put(b, joining ? 'Вешаем…' : 'Повесить мой шар'); },
+    upd(r) {
+      // Открыл в другом браузере: можно вернуться к своему шару вместо «Зоя 2» с нулём очков
+      const free = S.me ? [] : S.players.filter((p) => p.free);
+      put(r.querySelector('.again'), free.length ? `<p>Уже играл? Вернись к своим очкам:</p><div>${free.map((p) => `<button data-a="claim" data-id="${esc(p.id)}">${ball({ ...p, on: true }, 34)}<b>${esc(p.name)}</b><span>${num(p.score)}</span></button>`).join('')}</div>` : '');
+      const b = r.querySelector('[data-a=go]'); b.disabled = joining; put(b, joining ? 'Вешаем…' : 'Повесить мой шар'); },
     acts: {
       e(el) { emo = el.dataset.e; buzz(8); for (const b of app.querySelectorAll('.emos button')) b.classList.toggle('on', b === el); app.querySelector('.myball').innerHTML = ball({ emoji: emo, hue: last.hue ?? 1 }, 72); },
       go() { go(app); },
+      claim(el) { const p = byId(el.dataset.id); if (!p) return; ob = null; buzz(12); store.set('mo_me', { name: p.name, emoji: p.emoji }); C.send({ t: 'claim', id: p.id }); },
     },
   };
 }
@@ -630,7 +646,7 @@ function choice(q) {
 function paintPicked(r, sel, val, q) {
   const a = answered(q), v = myValue(q);
   for (const el of r.querySelectorAll(sel)) { const on = a && String(val(el)) === String(v); el.classList.toggle('on', on); el.classList.toggle('dim', a && !on); el.disabled = a || el.hasAttribute('data-off'); }
-  put(r.querySelector('.wait'), a ? waitLine() : '');
+  put(r.querySelector('.wait'), a ? waitLine() + undoBtn() : '');
 }
 const layGrid = (g, n) => { const c = n <= 4 ? 2 : n <= 9 ? 3 : 4; g.className = `pgrid g${c}`; g.style.setProperty('--r', Math.ceil(n / c)); };
 const pbtn = (p, attr = '') => `<button class="pb" data-a="p" data-id="${esc(p.id)}" ${attr}>${ball(p, 'var(--bs)')}<b>${esc(p.name)}</b></button>`;
@@ -924,7 +940,7 @@ function doneScreen(q) {
     stopwatch: () => '<p>Сколько вышло, узнаем вместе</p>',
     simon: () => (Array.isArray(v) ? `<div class="leds done">${v.map((i) => `<i style="background:${ANSWER_COLORS[i]}"></i>`).join('')}</div>` : ''),
   }[q.kind];
-  return { cls: 'mid done', html: `${q.kind === 'reaction' && v === -1 ? '' : '<h1>Принято!</h1>'}${(v != null && d?.()) || ''}<p class="wait"></p>`, upd(r) { put(r.querySelector('.wait'), waitLine()); } };
+  return { cls: 'mid done', html: `${q.kind === 'reaction' && v === -1 ? '' : '<h1>Принято!</h1>'}${(v != null && d?.()) || ''}<p class="wait"></p>`, upd(r) { put(r.querySelector('.wait'), waitLine() + undoBtn()); } };
 }
 
 // ---------- голосование ----------
@@ -1032,6 +1048,7 @@ function start() {
     onStatus(s) { status = s; if (S) $('net').hidden = s !== 'lost'; else if (s === 'lost') { slow = true; render(); } },
     onErr(e) {
       joining = false;
+      if (e === 'busy') { toast('Этот игрок сейчас на связи с другого телефона'); return; }
       if (e === 'name') { ob = null; toast('Такое имя не подходит. Попробуй другое'); render(); return; }
       if (e === 'noroom') { const auto = creds?.auto; store.set('mo_last', null); leave(auto ? 'Прошлая комната уже закрыта' : 'Такой комнаты нет. Сверь код с телевизором'); }
       else if (e === 'badpin') leave('Пароль не подошёл. Он под кодом на телевизоре', creds?.code);
@@ -1047,7 +1064,7 @@ document.addEventListener('touchstart', (e) => { if (e.target.closest?.('.pad,.f
 let lock = null;
 async function wake() { if (lock || document.hidden) return; try { lock = await navigator.wakeLock?.request('screen') || null; lock?.addEventListener('release', () => { lock = null; }); } catch { lock = null; } }
 document.addEventListener('pointerup', wake);
-document.addEventListener('visibilitychange', () => { if (!document.hidden) wake(); else stopAudio(); });
+document.addEventListener('visibilitychange', () => { C?.send({ t: 'away', on: document.hidden }); if (!document.hidden) wake(); else stopAudio(); });
 
 const url = new URLSearchParams(location.search);
 const qr = cleanCode(url.get('r')), last = store.get('mo_last');

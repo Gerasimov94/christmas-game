@@ -178,7 +178,10 @@ class Bot extends Client {
     if (!q.subs.includes(s.me.id)) return
     const others = s.players.filter(p => p.id !== s.me.id), id = q.id
     const think = q.left ?? s.left ? rand(0.08, 0.7) * s.left : T(rand(1500, 9000))
-    const ans = (v, ms = think) => this.later(ms, id, 'ask', () => this.send({ t: 'ans', qid: id, v }))
+    const ans = (v, ms = think) => this.later(ms, id, 'ask', () => {
+      this.send({ t: 'ans', qid: id, v })
+      if (Math.random() < 0.15) this.later(T(300), id, 'ask', () => { this.send({ t: 'undo', qid: id }); this.later(T(400), id, 'ask', () => this.send({ t: 'ans', qid: id, v })) })
+    })
     if (Math.random() < 0.04) return // задумался и не ответил
     if (q.stage === 'vote') {
       const e = q.entries.filter(e => !e.mine)

@@ -107,9 +107,9 @@ V.lobby = {
       </div>
     </div>
     <div class="l-tree"><div class="tree">${art.tree}</div><div class="tree-star">${art.treeStar}</div><div id="balls"></div><p id="lstat"></p></div>
-    <div class="l-side"><div id="ny" class="ny"></div><div class="prog card"><h2>В программе</h2><ol id="prog"></ol><p id="plen"></p></div></div>
+    <button id="mus" class="mus"></button><div class="l-side"><div id="ny" class="ny"></div><div class="prog card"><h2>В программе</h2><ol id="prog"></ol><p id="plen"></p></div></div>
   </section>`,
-  mount() { paintQR(); },
+  mount() { paintQR(); const b = $('#mus'), t = () => { b.textContent = snd.lobbyOn() ? '♫ Музыка играет' : '♫ Музыка выключена'; b.classList.toggle('off', !snd.lobbyOn()); }; t(); b.onclick = () => { snd.toggleLobby(); t(); b.blur(); }; },
   update(s) {
     $('#tcode').textContent = s.code; $('#tpin').textContent = s.pin ?? '';
     const box = $('#balls'), have = new Map($$('.hang', box).map((e) => [e.dataset.id, e]));
@@ -506,13 +506,14 @@ const seen = { all: (() => { try { return JSON.parse(localStorage.getItem('mo-se
 let room = mem.get(); if (room && !(Date.now() - room.at < 12 * 3600e3)) room = null;
 
 function onState(s) {
-  const old = S; S = s; setClock(s);
+  const old = S; S = s; back = null; setClock(s);
   if (s.code && s.key && (room?.code !== s.code || room?.key !== s.key || Date.now() - room.at > 60e3)) { room = { code: s.code, key: s.key, at: Date.now() }; mem.set(room); if (old && old.code !== s.code) key = ''; }
   if (Array.isArray(s.q?.seen)) seen.add(s.q.seen);
   if (old && s.phase === 'lobby') s.players.forEach((p, i) => { if (!old.players.some((o) => o.id === p.id)) sfx.join(i); });
   if (menuId && (s.phase !== 'lobby' || !s.players.some((p) => p.id === menuId))) closeMenu();
   try { render(old); } catch (e) { console.error('render', e); }
   syncMedia(s); holdPause();
+  snd.lobby(s.phase === 'lobby' && !nyOn());
   drawPause();
 }
 
@@ -629,6 +630,7 @@ menu.addEventListener('click', (e) => { const b = e.target.closest('button'); if
 const cmd = (c, x) => net?.send({ t: 'cmd', c, ...x });
 let lastCmd = 0;
 document.addEventListener('keydown', (e) => {
+  if (e.target.matches?.('input')) return;
   if (e.metaKey || e.ctrlKey || e.altKey) return;
   if (!started) { if (e.code === 'Space' && document.activeElement?.tagName !== 'BUTTON') { e.preventDefault(); begin(true); } return; }
   if (nyState === 'party') { e.preventDefault(); endParty(); return; }
@@ -649,17 +651,18 @@ async function awake() { if (!started || document.hidden || lock) return; try { 
 document.addEventListener('visibilitychange', awake); setInterval(awake, 30000);
 
 // ——— старт ———
+let back = null; // вход в идущую игру с другого браузера: код и пароль
 function begin(keep) {
   if (started) return; started = true; if (!keep) { room = null; mem.set(null); }
-  snd.unlock(); sfx.fanfare(); awake();
+  snd.unlock(); sfx.fanfare(); snd.lobby(true); awake();
   document.documentElement.requestFullscreen?.().catch(() => {});
   app.innerHTML = '<section class="tune"><h1>Настраиваем антенну…</h1></section>'; document.body.dataset.screen = 'tune';
   snd.onMedia((t, qid) => net.send({ t, qid }));
   net = connect({
-    hello: () => ({ t: 'hello', role: 'tv', seen: seen.all, ...(room ? { code: room.code, key: room.key } : {}) }),
+    hello: () => ({ t: 'hello', role: 'tv', seen: seen.all, ...(back || (room ? { code: room.code, key: room.key } : {})) }),
     onState,
     onTick: (m) => { if (S?.q?.kind === 'tug') V.tug.tick(m); },
-    onErr: (e) => { console.warn('server err', e); if (e === 'noroom' || e === 'badpin') { room = null; mem.set(null); setTimeout(() => net.reconnect(), 500); } else if (e === 'toomany') { toast('Сервер занят. Попробую ещё раз через 20 секунд'); setTimeout(() => net.reconnect(), 20000); } },
+    onErr: (e) => { console.warn('server err', e); if (back) { toast(e === 'noroom' ? 'Такой комнаты нет' : e === 'badpin' ? 'Пароль не подошёл' : 'Слишком много попыток, подожди минуту'); setTimeout(() => location.reload(), 2500); } else if (e === 'noroom' || e === 'badpin') { room = null; mem.set(null); setTimeout(() => net.reconnect(), 500); } else if (e === 'toomany') { toast('Сервер занят. Попробую ещё раз через 20 секунд'); setTimeout(() => net.reconnect(), 20000); } },
     onStatus: (st) => { lost = st === 'lost'; lostEl.hidden = !lost; if (lost) snd.pause(true); drawPause(); },
   });
   findBase();
@@ -667,5 +670,6 @@ function begin(keep) {
 $('#snow').innerHTML = Array.from({ length: 26 }, (_, i) => `<i style="left:${(i * 37.7) % 100}%;--z:${.5 + (i % 5) * .22}rem;--t:${9 + (i * 5) % 11}s;--d:${-(i * 3.7) % 20}s"></i>`).join('');
 setScene('home');
 app.innerHTML = `<section class="start"><div class="bigset">${art.tvset}<div class="bs-screen"><h1>Мандариновый<br>огонёк</h1><p>Новогодняя игра на всю компанию</p></div></div>
-  <div class="st-side"><button class="btn btn-main" id="on">Включить</button>${room ? `<button class="btn btn-quiet" id="fresh">Новая комната</button><p>«Включить» вернёт в комнату ${esc(room.code)}</p>` : '<p>Подключи ноутбук к телевизору и сделай звук погромче</p>'}<ul><li><kbd>Пробел</kbd>дальше</li><li><kbd>P</kbd>пауза</li><li><kbd>S</kbd>пропустить раунд</li><li><kbd>M</kbd>звук</li><li><kbd>F</kbd>весь экран</li></ul></div></section>`;
+  <div class="st-side"><button class="btn btn-main" id="on">Включить</button>${room ? `<button class="btn btn-quiet" id="fresh">Новая комната</button><p>«Включить» вернёт в комнату ${esc(room.code)}</p>` : '<p>Подключи ноутбук к телевизору и сделай звук погромче</p>'}<a href="/?play">Я игрок, открыть на телефоне</a><ul><li><kbd>Пробел</kbd>дальше</li><li><kbd>P</kbd>пауза</li><li><kbd>S</kbd>пропустить раунд</li><li><kbd>M</kbd>звук</li><li><kbd>F</kbd>весь экран</li></ul><details class="st-back"><summary>Вернуться в идущую игру</summary><form><input name="code" maxlength="4" placeholder="Код" autocomplete="off" aria-label="Код комнаты"><input name="pin" maxlength="4" inputmode="numeric" placeholder="Пароль" autocomplete="off" aria-label="Пароль"><button class="btn">Войти</button></form></details></div></section>`;
+$('.st-back form').addEventListener('submit', (e) => { e.preventDefault(); const code = e.target.code.value.trim().toUpperCase(), pin = e.target.pin.value.trim(); if (code.length === 4 && pin.length === 4) { back = { code, pin }; begin(true); } else toast('Код: 4 буквы, пароль: 4 цифры'); });
 $('#on').onclick = () => begin(true); $('#fresh')?.addEventListener('click', () => begin(false)); $('#on').focus();

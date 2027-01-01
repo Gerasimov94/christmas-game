@@ -71,7 +71,7 @@ const server = http.createServer(async (req, res) => {
       return b ? send(200, 'image/png', b, { 'Cache-Control': 'private, max-age=86400, immutable' }) : send(404, 'text/plain', 'no image')
     }
     // Главная на телевизоре и компьютере сразу открывает большой экран; телефоны и ссылки из QR (?r=) идут на вход для гостей
-    if (p === '/' && !u.searchParams.has('r') && bigScreen(req.headers['user-agent'] || '')) {
+    if (p === '/' && !u.searchParams.has('r') && !u.searchParams.has('play') && bigScreen(req.headers['user-agent'] || '')) {
       res.writeHead(302, { Location: '/tv' + u.search, 'Cache-Control': 'no-store', Vary: 'User-Agent' })
       return res.end()
     }
@@ -183,8 +183,23 @@ function hello(c, m, ip) {
     room.attach(c)
   }
   const room = typeof m.code === 'string' ? rooms.get(m.code.trim().toUpperCase()) : null
+  /** Пароль верный? Ошибку отправляет сам */
+  const pinOk = () => {
+    const k = ip + ' ' + room.code, f = recentFails(k)
+    // Гости сидят за одним NAT с телевизором: чужие опечатки не должны закрыть дверь всей компании
+    const home = [...room.clients].some(x => x.ip === ip)
+    if (f.length >= (home ? 100 : 15)) { err('toomany'); return false }
+    if (String(m.pin ?? '') !== room.pin) { fails.set(k, [...f, Date.now()]); err('badpin'); return false }
+    return true
+  }
   if (m.role === 'tv') {
     let r = room && m.key === room.key ? room : null
+    // Другой браузер или другой телевизор: вернуться в идущую игру можно по коду и паролю
+    if (!r && m.pin !== undefined) {
+      if (!room) return err('noroom')
+      if (!pinOk()) return
+      r = room
+    }
     if (!r) {
       const mine = recentRooms(ip)
       if (mine.length >= MAX_ROOMS_MIN || !(r = createRoom())) return err('toomany')
@@ -200,11 +215,7 @@ function hello(c, m, ip) {
   if (room.isKicked(m.pid)) return err('kicked')
   const known = room.byPid.get(m.pid)
   if (!known) {
-    const k = ip + ' ' + room.code, f = recentFails(k)
-    // Гости сидят за одним NAT с телевизором: чужие опечатки не должны закрыть дверь всей компании
-    const home = [...room.clients].some(x => x.ip === ip)
-    if (f.length >= (home ? 100 : 15)) return err('toomany')
-    if (String(m.pin ?? '') !== room.pin) { fails.set(k, [...f, Date.now()]); return err('badpin') }
+    if (!pinOk()) return
     if (room.players.size >= 16) return err('full')
   }
   c.room?.detach(c)
@@ -218,7 +229,7 @@ setInterval(() => {
     ws.alive = false
     ws.ping()
   }
-}, 20000)
+}, 10000)
 
 server.on('error', e => { console.error('[http]', e.message); process.exit(1) })
 server.listen(PORT, '0.0.0.0', () => {

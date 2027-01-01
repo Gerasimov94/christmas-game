@@ -1,3 +1,4 @@
+import LOBBY from './lobby-tracks.js';
 // Весь звук ТВ: синтез эффектов (WebAudio) и музыка вопросов (audio или YouTube).
 let ctx = null, out = null, muted = false;
 export const isMuted = () => muted;
@@ -143,7 +144,39 @@ export function stop(fade = 500) {
   fadeT = setInterval(() => { const k = (Date.now() - t0) / fade; if (k >= 1) { clearInterval(fadeT); el.pause(); } else el.volume = v0 * (1 - k); }, 30);
 }
 export function setMuted(m) {
-  muted = m; el.muted = m;
+  muted = m; el.muted = m; bg.muted = m;
   try { m ? yt?.mute() : yt?.unMute(); } catch {}
   if (out) out.gain.value = m ? 0 : .5;
+}
+
+// ——— фон в лобби ———
+const bg = new Audio(); bg.preload = 'auto';
+const BG_VOL = .38;
+let bgOn = false, bgWant = false, bgFade = 0, bgBad = 0, bgList = [];
+try { bgOn = localStorage.getItem('mo-lobby-music') !== 'off'; } catch { bgOn = true; }
+export const lobbyOn = () => bgOn;
+function bgNext() {
+  if (!bgList.length) bgList = [...LOBBY].sort(() => Math.random() - .5);
+  bg.src = bgList.pop(); bg.volume = bgWant && bgOn ? BG_VOL : 0;
+  bg.play().catch(() => {});
+}
+function bgTo(v, ms) {
+  clearInterval(bgFade);
+  const a = bg.volume, t0 = Date.now();
+  bgFade = setInterval(() => { const k = Math.min(1, (Date.now() - t0) / ms); bg.volume = a + (v - a) * k; if (k === 1) { clearInterval(bgFade); if (!v) bg.pause(); } }, 40);
+}
+bg.addEventListener('playing', () => { bgBad = 0; });
+bg.addEventListener('ended', () => { if (bgWant && bgOn) bgNext(); });
+bg.addEventListener('error', () => { if (bgWant && bgOn && ++bgBad < 6) setTimeout(() => { if (bgWant && bgOn) bgNext(); }, 800); });
+/** want — сейчас на экране лобби. Вызывается на каждый state, повторный вызов ничего не меняет */
+export function lobby(want) {
+  if (want === bgWant) return;
+  bgWant = want;
+  if (want && bgOn) { if (!bg.src) bgNext(); else { bg.volume = 0; bg.play().catch(() => {}); } bgTo(BG_VOL, 1500); } else if (bg.src) bgTo(0, 900);
+}
+export function toggleLobby() {
+  const w = bgWant; lobby(false); bgOn = !bgOn;
+  try { localStorage.setItem('mo-lobby-music', bgOn ? 'on' : 'off'); } catch {}
+  lobby(w);
+  return bgOn;
 }

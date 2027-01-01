@@ -266,3 +266,8 @@ canvas { display: block; width: min(100%, calc(100dvh - 330px)); width: min(100c
 }
 /* телефон на боку: не ломаемся, просто прокручиваемся */
 @media (orientation: landscape) and (max-height: 480px) { .draw .paper { min-height: 230px; } #app .opts { grid-template-columns: 1fr 1fr; min-height: 150px; } }
+
+/* отмена ответа и возврат к своему игроку */
+.undo { display: block; margin: 8px auto 0; min-height: 44px; padding: 8px 20px; border: 2px solid currentColor; border-radius: 14px; font-weight: 700; color: inherit; }
+.again:empty { display: none; } .again p { margin: 0 0 8px; font-weight: 600; } .again > div { display: grid; gap: 8px; max-height: 236px; overflow-y: auto; }
+.again button { display: grid; grid-template-columns: 38px 1fr auto; align-items: center; gap: 10px; min-height: 54px; padding: 8px 14px 6px 10px; border-radius: 14px; background: var(--bg2); color: inherit; text-align: left; } .again b { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
